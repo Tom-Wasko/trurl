@@ -63,4 +63,29 @@
 - **Klapek:** klapek-trurl. Pisz do niego tylko: koniec wątku, pytanie „co i po co”, blokada.
 
 ## Raport
-<!-- Pisze wyko na końcu. -->
+**Stan:** gotowe (część wymagająca człowieka: do próby szefa, lista niżej)
+**Zmienione pliki:** `plugin/.claude-plugin/plugin.json`, `plugin/skills/{trurl,dalej,sprawdz}/SKILL.md`, `plugin/output-styles/trurl.md`,
+`plugin/hooks/{hooks.json,start.js}`, `plugin/README.md`, ten raport. `prototypy/` nietknięte.
+**Dowód:**
+- `claude plugin validate plugin` → `✔ Validation passed` (tylko rada o wpisie instalacji z marketplace, to Z10).
+- Hook, pusty folder: `echo '{"cwd":"_robocze/test-rdzen/pusty"}' | node plugin/hooks/start.js` → `...additionalContext":"Trurl: w tym folderze nie ma jeszcze projektu (brak trurl/plan.md). Przywitaj się krótko i powiedz uczniowi, że żeby zacząć, wystarczy wpisać /trurl."`
+- Hook, folder z planem: `... z-planem` → `"Trurl: projekt ucznia już istnieje. Cel: Strona z poradnikami dla młodych. Etap: Budowa. Następne zadanie: Strona główna. Licznik pomocy: 1. Pliki: ..."`
+- `claude -p --plugin-dir ../../../plugin "..."` w folderze testowym poza gitem → widoczne skille `trurl:trurl`, `trurl:dalej`, `trurl:sprawdz`; styl „Trurl” aktywny sam (force-for-plugin);
+  hook wstrzyknął kontekst „brak trurl/plan.md”, a Claude przywitał się i podpowiedział `/trurl`.
+**Decyzje, które podjąłem:**
+- Styl odpowiedzi dostarczony przez plugin (`output-styles/`, `force-for-plugin: true`, https://code.claude.com/docs/en/output-styles); zadziałało w próbie `-p`.
+- Hook w formie `command: node` + `args` z `${CLAUDE_PLUGIN_ROOT}` (https://code.claude.com/docs/en/hooks), matcher `startup|resume|clear`; kontekst przez `hookSpecificOutput.additionalContext`.
+- Wspólne zasady (ton, okienka, „najpierw spróbuj sam”, licznik `pomoc`) powtórzone w każdym skillu i w stylu, bo skille nie dzielą plików, a `CLAUDE.md` pluginu nie jest ładowany (https://code.claude.com/docs/en/plugins-reference).
+- Etapy w `stan.json` jako teksty: Pomysł, Plan, Budowa, Sprawdzenie, Gotowe; `pomoc` to licznik liczbowy (nazwy pól po polsku, bez ogonków).
+**Ustalenie ważne dla szefa:** skille z pluginu mają pełne nazwy `/trurl:trurl`, `/trurl:dalej`, `/trurl:sprawdz` (dokumentacja: `/plugin:skill`,
+https://code.claude.com/docs/en/plugins). Czy samo `/trurl`, `/dalej`, `/sprawdz` też działa, **niesprawdzone** (nie da się z `-p`); w README jest uwaga. Jeśli nie działa, uczeń musi pisać dłuższą nazwę (do rozwiązania w Z10, np. krótkie aliasy w `commands/`).
+**Lista do próby szefa (wymaga człowieka):**
+1. Czy `/trurl` bez prefiksu się podpowiada i uruchamia.
+2. Okienka (AskUserQuestion) w rozmowie startowej: czy pytania wyglądają dobrze, czy są 2–4 opcje z rekomendacją.
+3. Otwieranie szkicu w przeglądarce (`start "" index.html` na Windows) i prośba o zgodę na uruchomienie polecenia.
+4. Czy Trurl naprawdę zapisuje `trurl/plan.md`, `zadania.md`, `decyzje.md`, `stan.json` i czy po ponownym uruchomieniu hook podaje stan.
+5. `/dalej` i `/sprawdz` na żywo (odhaczanie, zmiana etapu, podsumowanie na końcu); ton i czas pierwszych ~10 minut.
+**Pytania do szefa:** brak.
+**Propozycje (poza zakresem):** aliasy poleceń bez prefiksu; sprawdzenie, czy AskUserQuestion działa bez wpisu w `allowed-tools` (w dokumentacji niepotwierdzone);
+test na Windows PowerShell i na Macu polecenia otwierania strony; zwiększenie licznika `pomoc` jest wykonywane przez Claude, więc warto je przejrzeć w próbie.
+**Commity:** patrz `git log` gałęzi `worktree-podroz-01-interfejs`.
