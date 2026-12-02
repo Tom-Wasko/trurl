@@ -17,7 +17,7 @@ potem wygląd i łatwa instalacja (Z10). 07.12 koleżanka robi z Trurlem swoją 
 ## Wątki
 | Wątek | Kto | Plik | Stan |
 |---|---|---|---|
-| rdzen (Z9) | wyko-trurl-01-interfejs (kontynuacja) | `watek-rdzen.md` | w toku |
+| rdzen (Z9) | wyko-trurl-01-interfejs (kontynuacja) | `watek-rdzen.md` | scalony 19:50; próba szefa w toku |
 | wyglad (Z10) | ten sam wyko | `watek-wyglad.md` (jutro) | czeka na próbę szefa |
 | proba (Z4) | szef + Klapek | notatki w `Stan.md` | czeka na rdzeń |
 

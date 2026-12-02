@@ -1,6 +1,6 @@
 # Stan
 <!-- Jedyne „teraz” projektu. Pisze Archi; Pomocnik tylko w sekcji „Od Pomocnika”. -->
-Klapek żył: 2026-12-02 19:40
+Klapek żył: 2026-12-02 19:50
 Tryb: komp
 
 ## Podróż
@@ -10,7 +10,7 @@ Plan: `dokumentacja/podroze/02-alfa/plan.md`. Poprzednia: 01-rozpoznanie zamkni�
 ## Wątki
 | Wątek | Sesja | Gałąź | Stan |
 |---|---|---|---|
-| 02/rdzen | wyko-trurl-01-interfejs (kontynuacja) | worktree-podroz-01-interfejs | w toku |
+| 02/rdzen | wyko-trurl-01-interfejs (czeka na uwagi z próby) | worktree-podroz-01-interfejs | scalony 19:50; próba szefa na żywo |
 
 ## Czeka na szefa
 <!-- Pytania z opcjami (rekomendacja pierwsza). Dziennik pokazuje je w „Czeka na Ciebie”. Format:
