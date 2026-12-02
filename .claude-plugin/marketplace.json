@@ -1,0 +1,12 @@
+{
+  "name": "trurl",
+  "description": "Trurl: praca z AI nad własnym projektem, dla początkujących.",
+  "owner": { "name": "Tom-Wasko" },
+  "plugins": [
+    {
+      "name": "trurl",
+      "source": "./plugin",
+      "description": "Prowadzi projekt od pomysłu do gotowego efektu i uczy pracować z AI."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Trurl lawenda ciemna",
+  "base": "dark",
+  "overrides": {
+    "claude": "#c6b3f2",
+    "claudeShimmer": "#ded1fb",
+    "text": "#f5edda",
+    "inactive": "#a89cbd",
+    "subtle": "#6b5f82",
+    "suggestion": "#c6b3f2",
+    "permission": "#c6b3f2",
+    "remember": "#c6b3f2",
+    "promptBorder": "#9d88cf",
+    "bashBorder": "#c6b3f2",
+    "success": "#9fd3a8",
+    "warning": "#ecc77d",
+    "error": "#f09aa3",
+    "userMessageBackground": "#392f4d",
+    "userMessageBackgroundHover": "#443860",
+    "bashMessageBackgroundColor": "#332b45",
+    "memoryBackgroundColor": "#332b45",
+    "selectionBg": "#5a4a7d"
+  }
+}
