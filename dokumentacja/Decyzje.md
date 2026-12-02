@@ -23,7 +23,9 @@
 - 2026-12-02 · Zarys, dostęp: szkoła szefa daje uczniom dostęp do Claude, ale Trurl ma być dostępny dla wszystkich. README musi mieć dobrą instrukcję instalacji Claude Code dla uczniów liceum szefa i alternatywy dla innych (Z8, później).
 - 2026-12-02 · Zarys: etapy drogi mają własne, polskie nazwy w stylu Trurla (inspirowane 4D, bez licencji i żargonu).
 - 2026-12-02 · Zarys: postęp widać na mapie drogi z etapami (gdzie jestem, co umiem, co dalej); etap zalicza coś widocznego w projekcie.
+- 2026-12-02 · Forma: aplikacja Claude Desktop onieśmiela, więc na start terminal. Docelowo własna aplikacja z dostępem do Claude Code (albo tylko wysyłająca mu polecenia) albo całkowity redesign terminala, jeśli możliwy; wybór szef zostawił Klapkowi. Próba prototypu na żywo później; Anthropic na razie nie pytamy o zgodę na logowanie.
 
 ## Klapka
 <!-- RRRR-MM-DD · decyzja „jak” jednym zdaniem. Szef może poprosić o zmianę. -->
 - 2026-12-02 · Research robi jeden wyko (Sonnet) w tle, do jednego pliku `wiedza/research-droga.md`; Klapek z raportu robi stronę.
+- 2026-12-02 · Forma (na prośbę szefa): Trurl to „przebudowa terminala” w Claude Code: plugin z modem (panel z mapą drogi, pasek, motyw w lawendzie i kremie), styl odpowiedzi i polecenia. Własna aplikacja odpada na teraz, bo logowanie kontem claude.ai w cudzej aplikacji wymaga zgody Anthropic (`wiedza/interfejs.md`), a plugin działa na szkolnej subskrypcji i jest oficjalnie wspierany.
