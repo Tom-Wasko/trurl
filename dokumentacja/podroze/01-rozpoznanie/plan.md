@@ -7,7 +7,7 @@ Zebrać wiedzę o podobnych pomysłach i zdefiniować „drogę” od magicznego
 a równolegle w rozmowie z szefem spisać zarys Trurla (Z6). Oba wyniki zasilą Z2 (próby interfejsu) i Z3 (wybór formy).
 
 ## Kryteria sukcesu (zatwierdzone przez szefa)
-- [ ] Raport: 15–20 źródeł z odnośnikami
+- [x] Raport: 15–20 źródeł z odnośnikami
 - [x] 2–3 warianty drogi + rekomendacja
 - [ ] Strona raportu do czytania na telefonie
 - [ ] Zarys Trurla spisany i zatwierdzony
@@ -18,7 +18,7 @@ a równolegle w rozmowie z szefem spisać zarys Trurla (Z6). Oba wyniki zasilą 
 ## Wątki
 | Wątek | Kto | Plik | Stan |
 |---|---|---|---|
-| research | wyko | `watek-research.md` | scalony; poprawka: sprawdzenie źródeł |
+| research | wyko | `watek-research.md` | scalony (15/19 źródeł sprawdzonych) |
 | interfejs | wyko | `watek-interfejs.md` | w toku |
 | zarys | Klapek | `watek-zarys.md` | w toku |
 
