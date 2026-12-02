@@ -37,9 +37,11 @@
 - 2026-12-02 · Uwaga z próby: pytania Trurla mają mieć więcej sensownych opcji, nie tylko „jak mówi model albo napisz sam”; Trurl traktuje ucznia trochę zbyt dziecinnie (Z11).
 
 - 2026-12-02 · Na koniec podróży 02: krytyka wartości dydaktycznej i ryzyka zniechęcenia ucznia, oparta na nowym researchu (Z12).
+- 2026-12-02 · Plan podróży 02: ton jak teraz (humor Lema), ale mniej ciepło i bez zdrobnień; etapy zostają zwykłe; na 07.12 cały wygląd (pasek, panel z mapą, motyw lawenda/krem, ciemny motyw); koleżanka pracuje na swoim komputerze z kontem szkolnym i instaluje Trurla na początku spotkania 07.12.
 
 ## Klapka
 - 2026-12-02 · Alfa jako plugin `plugin/` (skille `trurl`, `dalej`, `sprawdz`, hook SessionStart); pliki ucznia w `trurl/` (plan, zadania, decyzje, stan.json); rdzeń i wygląd robi ten sam wyko (kontynuacja wątku interfejs).
 <!-- RRRR-MM-DD · decyzja „jak” jednym zdaniem. Szef może poprosić o zmianę. -->
 - 2026-12-02 · Research robi jeden wyko (Sonnet) w tle, do jednego pliku `wiedza/research-droga.md`; Klapek z raportu robi stronę.
 - 2026-12-02 · Forma (na prośbę szefa): Trurl to „przebudowa terminala” w Claude Code: plugin z modem (panel z mapą drogi, pasek, motyw w lawendzie i kremie), styl odpowiedzi i polecenia. Własna aplikacja odpada na teraz, bo logowanie kontem claude.ai w cudzej aplikacji wymaga zgody Anthropic (`wiedza/interfejs.md`), a plugin działa na szkolnej subskrypcji i jest oficjalnie wspierany.
+- 2026-12-02 · Podróż 02: Z11 (teksty skilli i stylu) robi Klapek sam; wygląd i instalacja (Z10 z Z8) nowy wyko równolegle, pliki rozłączne. Z8 wchodzi do 02, bo instalacja od zera u koleżanki jest warunkiem alfy.
