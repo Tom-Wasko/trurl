@@ -1,26 +1,37 @@
-# Plugin Trurl (wersja robocza 0.1)
+# Plugin Trurl (wersja 0.2)
 
 Trurl prowadzi projekt ucznia (strona, gra, quiz w przeglądarce) od pomysłu do gotowego efektu.
-Uczeń wpisuje same słowa, **bez ukośnika**: `trurl` (start albo „gdzie jesteśmy”), `dalej`, `sprawdz`.
-Wygląd (motyw, pasek, panel) i łatwa instalacja to następny etap. Wymaga Claude Code i konta z dostępem do niego.
+Uczeń wpisuje same słowa, **bez ukośnika**: `trurl`, `dalej`, `sprawdz`, `mapa`, `motyw`.
+
+Instalacja dla ucznia: [README w głównym folderze](../README.md). Skrót:
+
+    /plugin install trurl --marketplace Tom-Wasko/trurl
+
+Wymaga Claude Code 2.1.287 lub nowszego (mody) i konta z dostępem do niego. **Nie wymaga Node.js.**
 
 ## Co jest w środku
-- `.claude-plugin/plugin.json`: manifest.
+- `.claude-plugin/plugin.json`: manifest; lista marketplace jest w `../.claude-plugin/marketplace.json`.
 - `skills/trurl`, `skills/dalej`, `skills/sprawdz`: właściwa praca Trurla.
 - `output-styles/trurl.md`: styl odpowiedzi „Trurl” (włącza się sam, `force-for-plugin`).
-- `hooks/start.js`: na starcie sesji czyta `trurl/` ucznia i podaje Claude krótki stan (albo podpowiada słowo `trurl`).
-- `hooks/polecenie.js`: gdy cała wiadomość ucznia to `trurl`, `start`, `dalej`, `sprawdz` (z ukośnikiem lub bez, dowolna wielkość liter),
-  każe Claude wykonać odpowiedni skill. Powód: samo `/trurl` nie jest poleceniem (pełna nazwa skilla z pluginu to `/trurl:trurl`).
+- `hooks/register.tsx`: mod, działa w środku Claude Code:
+  - słowa bez ukośnika (`trurl`, `start`, `dalej`, `sprawdz` uruchamiają skill; `mapa` otwiera panel; `motyw` otwiera `/theme`),
+  - przy pierwszej wiadomości i przy słowach-poleceniach podaje Claude stan projektu z folderu `trurl/`,
+  - pasek na dole: etap, zadania X/Y, cel,
+  - panel „Mapa projektu” (też `/mapa`): 5 etapów, zadania, „kiedy gotowe”; sprawdza pliki co 1,5 s.
+- `hooks/stan.mjs`: czytanie plików ucznia, teksty i kolory (czyste funkcje); `stan.d.mts`, `types/index.d.ts`: typy.
+- `themes/`: motywy „Trurl lawenda jasna” i „Trurl lawenda ciemna”.
 
-## Próba na żywo (4 kroki)
-1. Utwórz pusty folder, np. `mkdir probatrurl`, i wejdź do niego: `cd probatrurl`.
-2. Uruchom Claude Code z pluginem, podając pełną ścieżkę do folderu `plugin` z tego repo: `claude --plugin-dir <ścieżka>/plugin`.
-3. Wpisz `trurl` (bez ukośnika) i odpowiadaj na pytania.
-4. Po pierwszym szkicu wpisz `dalej`, a na końcu `sprawdz`. Zamknij i uruchom ponownie: Trurl powinien wiedzieć, gdzie skończyliście.
+## Próba na żywo bez instalacji
+1. Utwórz pusty folder i wejdź do niego.
+2. `claude --plugin-dir <pełna ścieżka>/plugin`
+3. Wpisz `trurl` i odpowiadaj na pytania; potem `mapa`, `motyw`, `dalej`, `sprawdz`.
 
 Zapas, gdyby słowa nie zadziałały: pełne nazwy `/trurl:trurl`, `/trurl:dalej`, `/trurl:sprawdz`.
 
-## Walidacja i testy hooków
-- `claude plugin validate plugin`
-- `echo '{"cwd":"<folder>"}' | node plugin/hooks/start.js`
-- `echo '{"prompt":"dalej"}' | node plugin/hooks/polecenie.js`
+## Testy
+| Polecenie (z głównego folderu repo) | Co sprawdza |
+| --- | --- |
+| `claude plugin validate plugin` i `claude plugin validate .` | plugin i marketplace |
+| `claude plugin test plugin` | mod: panel, pasek, słowa (`testy/mod.test.tsx` w pluginie) |
+| `node testy/pasek.mjs` | linia paska w trzech etapach (Node potrzebny tylko tu) |
+| `python -X utf8 testy/symulacja.py` | 10 tur rozmowy z uczniem, kilka minut |
