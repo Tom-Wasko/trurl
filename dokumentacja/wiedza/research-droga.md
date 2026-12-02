@@ -2,15 +2,17 @@
 
 Podróż 01, wątek research. Data: 2026-12-02. Raport po polsku; źródła głównie angielskie i dwa polskie.
 
-**Uwaga o rzetelności:** źródła znalazłem wyszukiwarką (WebSearch). Nie miałem narzędzia do pobierania pełnych stron,
-więc opisy opieram na streszczeniach i stronach wyników. Tam, gdzie to źródło wtórne albo czegoś nie potwierdziłem,
-jest to zaznaczone. Liczby podaję tylko takie, które pojawiły się w wynikach.
+**Uwaga o rzetelności (poprawka 1, 2026-12-02):** źródła najpierw znalazłem wyszukiwarką, potem otwierałem je przez
+agenta `web-fetch`. **Otwarte i sprawdzone: 15 z 19** (nr 1, 2, 3, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17; przy nr 13 tylko streszczenie, przy nr 17 część strony).
+**Nie udało się otworzyć: 4** (nr 4, 11, 18, 19: błędy 404, 403, 500 albo strona bez treści). Ich opis pochodzi z wyników wyszukiwania i jest oznaczony „(nie otwarte)”.
+Poprawki względem pierwszej wersji: liczby NASK (55% i 51%) okazały się cytatem z innego badania, a nie wynikiem NASK; poradnik MEN pochodzi z 2023 r.;
+repozytorium kursów Anthropic jest zarchiwizowane; stan stron z 2026-12-02.
 
 ## 1. Najważniejsze (co z tego wynika dla Trurla)
 1. **AI się myli, a laik tego nie widzi.** Im bardziej ktoś ufa AI, tym mniej myśli krytycznie (Lee 2025), a AI brzmi
    przekonująco także wtedy, gdy się myli (Dell'Acqua 2023). Trurl musi uczyć *sprawdzania*, nie tylko pytania.
 2. **Podawanie gotowych odpowiedzi szkodzi nauce.** Uczniowie z „gołym” czatem wypadli na egzaminie gorzej niż ci bez AI;
-   wersja z podpowiedziami zamiast gotowca nie szkodziła (Bastani 2025). Trurl ma prowadzić, nie wyręczać.
+   wersja z podpowiedziami zamiast gotowca w dużej mierze łagodziła szkody (Bastani 2025). Trurl ma prowadzić, nie wyręczać.
 3. **Wymuszanie myślenia działa, ale ludzie go nie lubią** (Buçinca 2021). Dawać małymi porcjami i z jasnym „po co”.
 4. **Najtrudniejsze dla początkujących: powiedzieć, czego chcą, i przewidzieć, co AI zrobi** (Subramonyam 2024).
    Dobry pierwszy etap to nauka stawiania celu.
@@ -25,85 +27,98 @@ jest to zaznaczone. Liczby podaję tylko takie, które pojawiły się w wynikach
 
 ### Grupa 1: kursy i programy dla początkujących
 **1. Elements of AI** — Uniwersytet Helsiński i MinnaLearn, od 2018. https://elementsofai.com
-Darmowy kurs „obalający mity” o AI, bez wymagań z matematyki i programowania, własne tempo (jeden opis: ok. 25 godz.),
-dostępny w językach UE. *Dla Trurla:* dowód, że laików da się uczyć bez żargonu. Nie pracuje na własnym projekcie
+*(otwarte)* Darmowy kurs „Introduction to AI”, „bez skomplikowanej matematyki i programowania”, we własnym tempie (strona nie podaje liczby godzin).
+Współpraca MinnaLearn i uniwersytetu zaczęła się wiosną 2018. Wersje w językach UE (strona cytuje o tym ministra, listy języków nie podaje). *Dla Trurla:* dowód, że laików da się uczyć bez żargonu. Nie pracuje na własnym projekcie
 osoby; tę lukę może wypełnić Trurl.
 
-**2. Google AI Essentials** — Google, Coursera. https://www.coursera.org/learn/google-introduction-to-ai
-Kurs dla osób bez doświadczenia (wg opisów poniżej 5 godz.): wstęp do AI, narzędzia do pracy, pisanie poleceń,
-odpowiedzialne użycie. Płatny; część opinii: „za podstawowy”. *Dla Trurla:* przykład kursu „użytkowego”;
-kolejność (rozumiem → używam → odpowiedzialność) pasuje do etapów drogi.
+**2. Introduction to AI (część Google AI Essentials)** — Google Career Certificates, Coursera. https://www.coursera.org/learn/google-introduction-to-ai
+*(otwarte)* Kurs dla początkujących, 4 moduły: wprowadzenie, jak działa AI, AI w pracy, powtórka. Nagłówek podaje „1 godzina”, a czasy modułów
+sumują się do 86 minut. Zapis bezpłatny, certyfikat płatny; ocena 4,8 (ok. 13,7 tys. opinii); 17 wersji językowych. (Cały zestaw AI Essentials z pisaniem poleceń i odpowiedzialnym użyciem: wg wyników wyszukiwania, tej strony nie otwierałem.)
+*Dla Trurla:* przykład kursu „użytkowego”; kolejność (rozumiem → używam → odpowiedzialność) pasuje do etapów drogi.
 
-**3. AI Fluency: Framework & Foundations** — Anthropic (z prof. Rickiem Dakanem i Josephem Fellerem), 2025. https://www.anthropic.com/ai-fluency
-Ramy „4D”: Delegation (co oddać AI, a co zrobić samemu), Description (jak jasno opisać), Discernment (jak ocenić wynik),
-Diligence (odpowiedzialność). Kurs 12 lekcji, ok. 3–4 godz., materiały na licencji CC BY-NC-SA 4.0 (wolno niekomercyjnie, z podaniem źródła).
+**3. AI Fluency: Framework & Foundations** — Anthropic (Rick Dakan, Ringling College of Art and Design, i Joseph Feller, University College Cork), 2025. https://academy.claude.com/courses/ai-fluency-framework-foundations
+*(otwarte)* Ramy „4D”: Delegation (co oddać AI, a co zrobić samemu), Description (jak jasno opisać), Discernment (jak ocenić wynik),
+Diligence (odpowiedzialność). Kurs: 14 lekcji, 4 godziny, quiz i odznaka (wcześniejsze opisy mówiły o 12 lekcjach i 3–4 godz.; strona kursu podaje 14 i 4). Materiały na licencji CC BY-NC-SA 4.0 (wolno niekomercyjnie, z podaniem źródła; bez zmian na tej samej licencji).
 *Dla Trurla:* najlepszy gotowy szkielet „świadomej pracy”; cztery „D” można zamienić na cztery nawyki w programie.
 
-**4. AI competency framework for students** — UNESCO (aut. Fengchun Miao), 2024. https://raise.mit.edu/ai-competency-framework-for-students (kopia; oryginał w repozytorium UNESCO)
-12 kompetencji w czterech obszarach (nastawienie skupione na człowieku, etyka, techniki i zastosowania, projektowanie systemów AI)
+**4. AI competency framework for students** — UNESCO (aut. Fengchun Miao), 2024. https://unesdoc.unesco.org/ark:/48223/pf0000391105 *(nie otwarte: błąd 403; kopia na raise.mit.edu zwraca 404)*
+Wg wyników wyszukiwania: 12 kompetencji w czterech obszarach (nastawienie skupione na człowieku, etyka, techniki i zastosowania, projektowanie systemów AI)
 na trzech poziomach: rozumiem, stosuję, tworzę. *Dla Trurla:* gotowy podział na poziomy; pomaga opisać, „co osoba umie po etapie”.
 
-**5. Five Big Ideas in AI** — AI4K12 (AAAI i CSTA). https://ai4k12.org/wp-content/uploads/AI4K12_Five_Big_Ideas_Poster_v2.pdf
-Pięć wielkich idei dla szkół: postrzeganie, reprezentacja i rozumowanie, uczenie się, naturalna interakcja, wpływ na społeczeństwo.
+**5. Five Big Ideas in AI** — AI4K12 (AAAI i CSTA), plakat v2 z grudnia 2023. https://ai4k12.org/wp-content/uploads/AI4K12_Five_Big_Ideas_Poster_v2.pdf
+*(otwarte)* Pięć wielkich idei dla szkół: postrzeganie, reprezentacja i rozumowanie, uczenie się, naturalna interakcja, wpływ na społeczeństwo.
 *Dla Trurla:* co w szkołach uznaje się za „podstawy”. Trurl nie musi uczyć wszystkiego; wystarczą „uczenie się z danych” i „wpływ na społeczeństwo”.
 
-**6. Do czego AI nie służy. Przewodnik dla nauczycieli** — Ministerstwo Edukacji (2. wydanie; rok do sprawdzenia). https://www.gov.pl/web/ai/do-czego-ai-nie-sluzy-przewodnik-dla-nauczycieli
-Polski poradnik o ograniczeniach modeli językowych (wg wyników wyszukiwania; treści w całości nie czytałem). *Dla Trurla:* polski kontekst szkolny
-i język, którym mówi się o AI w szkołach; warto dobrać do niego słownictwo.
+**6. Do czego AI nie służy. Przewodnik dla nauczycieli** — Ministerstwo Edukacji i Nauki (grupa robocza „AI w edukacji”), strona z 11.12.2023. https://www.gov.pl/web/ai/do-czego-ai-nie-sluzy-przewodnik-dla-nauczycieli
+*(otwarta strona poradnika; samego pliku PDF nie czytałem)* Polski poradnik po „Chat GPT w szkole. Szanse i zagrożenia” (lipiec 2023). Według strony omawia kreatywność dużych modeli językowych, kwestie etyczne,
+wskazówki dla nauczycieli i zagrożenia wdrażania AI w szkole; wspomina „model 4K” (kreatywność, komunikacja, krytyczne myślenie, kooperacja). Treści: CC BY-SA 4.0.
+*Dla Trurla:* polski kontekst szkolny i słownictwo; „4K” to polski odpowiednik rozmowy o umiejętnościach przyszłości, warto dobrać do niego język.
 
 ### Grupa 2: narzędzia uczące obsługi w trakcie pracy
 **7. Output styles (Explanatory i Learning)** — dokumentacja Claude Code, Anthropic. https://code.claude.com/docs/en/output-styles
-Styl Explanatory dodaje wyjaśnienia „Insight” w trakcie pracy; styl Learning dodatkowo prosi osobę o napisanie części kodu.
-Przełączanie przez `/config`. *Dla Trurla:* gotowy mechanizm „AI uczy, nie tylko robi”. (Szczegóły techniczne: Z2.)
+*(otwarte)* Poza stylem domyślnym są cztery: Proactive, Concise, Explanatory, Learning. Explanatory dodaje krótkie bloki „Insight” wyjaśniające wybory;
+Learning robi to samo i prosi osobę o napisanie fragmentów kodu (znacznik `TODO(human)`). Przełączanie: `/output-style <styl>` albo `/config` → Output style,
+albo pole `outputStyle` w ustawieniach; strona podaje wymaganie nowszej wersji Claude Code. *Dla Trurla:* gotowy mechanizm „AI uczy, nie tylko robi”. (Szczegóły techniczne: Z2.)
 
 **8. Guidelines for Human-AI Interaction** — Amershi i in., Microsoft Research, CHI 2019. https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/
-18 zasad projektowania programów z AI w czterech fazach: na początku, w trakcie, gdy AI się myli, z czasem. Sprawdzone na 20 popularnych produktach.
+*(otwarte)* 13 autorów (m.in. Saleema Amershi, Eric Horvitz), maj 2019, wyróżnienie na CHI. 18 zasad projektowania programów z AI, sprawdzonych na 20 popularnych produktach z 49 projektantami.
+Podział na cztery fazy (na początku, w trakcie, gdy AI się myli, z czasem) pochodzi z wyników wyszukiwania; strona publikacji go nie podaje.
 *Dla Trurla:* lista kontrolna do projektu ekranów: jasno mówić, co AI umie i jak się myli, łatwo poprawiać błędy. Autorzy zaznaczają, że to nie sztywna lista.
 
-**9. Interaktywny kurs pisania poleceń** — Anthropic (repozytorium „courses”). https://github.com/anthropics/courses
-Ćwiczenia w notatnikach; wg opisów wymagają klucza API, więc nie są dla laika. *Dla Trurla:* przykład nauki przez ćwiczenia z natychmiastowym efektem,
+**9. Kursy Anthropic (repozytorium „courses”)** — Anthropic. https://github.com/anthropics/courses
+*(otwarte)* Pięć kursów, m.in. interaktywny kurs pisania poleceń; repozytorium zarchiwizowane (tylko do odczytu od 15.09.2026). Kursy używają SDK Claude i uczą zdobycia klucza API,
+więc nie są dla laika i wiążą się z kosztami API (strona zaleca tani model, by ograniczyć koszty). *Dla Trurla:* przykład nauki przez ćwiczenia z natychmiastowym efektem,
 ale też bariery wejścia: Trurl nie powinien wymagać od początkującego takich kroków.
 
 **10. Bridging the Gulf of Envisioning** — Subramonyam, Pea, Pondoc, Agrawala, Seifert, CHI 2024. https://arxiv.org/abs/2309.14459
-„Przepaść wyobraźni”: trudność w powiedzeniu AI, czego się chce, i w przewidzeniu, co zrobi (trzy luki: cel, instrukcja, możliwości; nazwy różnią się między wersjami).
+*(otwarte, arXiv: wersje z 09.2023 i 03.2024; strona nie wymienia CHI 2024, informacja o CHI pochodzi z wyników wyszukiwania)*
+„Przepaść wyobraźni”: trzy rozbieżności, w których gubi się użytkownik: czy model w ogóle potrafi wykonać zadanie, jak go poinstruować i jak ocenić, czy wynik spełnia cel.
 *Dla Trurla:* wskazuje, **gdzie** początkujący się gubią; program powinien pomagać w stawianiu celu (pytania prowadzące, przykłady).
 
 ### Grupa 3: badania o tym, jak laicy rozumieją AI i mu ufają
 **11. What is AI Literacy? Competencies and Design Considerations** — Duri Long, Brian Magerko (Georgia Tech), CHI 2020. https://aiunplugged.lmc.gatech.edu/wp-content/uploads/sites/36/2020/08/CHI-2020-AI-Literacy-Paper-Camera-Ready.pdf
-Definicja „AI literacy” (rozumienie i krytyczna ocena AI) z listą kompetencji i zaleceń projektowych; wyróżnienie na CHI. *Dla Trurla:* podstawa nazwania celu programu.
+*(nie otwarte: serwer PDF nie odpowiedział; opis z wyników wyszukiwania)* Definicja „AI literacy” (rozumienie i krytyczna ocena AI) z listą kompetencji i zaleceń projektowych; wyróżnienie na CHI. *Dla Trurla:* podstawa nazwania celu programu.
 
-**12. The Impact of Generative AI on Critical Thinking** — Lee i in. (Microsoft Research i współautorzy), CHI 2025. https://advait.org/files/lee_2025_ai_critical_thinking_survey.pdf
-Ankieta 319 pracowników, 936 przykładów. Większa ufność w AI wiązała się z mniejszym myśleniem krytycznym, większa pewność siebie z większym. Dane z samooceny, nie z pomiaru.
+**12. The Impact of Generative AI on Critical Thinking** — Hao-Ping Lee (Carnegie Mellon) z zespołem Microsoft Research Cambridge (Sarkar, Tankelevitch, Drosos, Rintel i in.), CHI 2025. https://advait.org/files/lee_2025_ai_critical_thinking_survey.pdf
+*(otwarte, pełny tekst)* Ankieta 319 pracowników umysłowych, 936 przykładów. Większa ufność w AI wiązała się z mniejszym myśleniem krytycznym, większa pewność siebie z większym. Dane z samooceny, nie z pomiaru.
 *Dla Trurla:* argument za budowaniem pewności siebie człowieka i nawyku weryfikacji.
 
 **13. Generative AI Without Guardrails Can Harm Learning** — Bastani i in., PNAS 2025 (wersja wstępna: SSRN). https://papers.ssrn.com/abstract=4895486
-Eksperyment w jednym tureckim liceum, prawie 1000 uczniów. W ćwiczeniach AI pomagało, ale po jego odebraniu grupa z „gołym” czatem wypadła o 17% gorzej niż kontrolna;
-wersja „korepetytor” (podpowiedzi zamiast gotowca) wypadła tak jak kontrolna. Uczniowie przeceniali, ile się nauczyli. Jedna szkoła, matematyka.
+*(otwarte tylko streszczenie, przez RePEc; PNAS 2025, tom 122(26); autorzy: H. Bastani, O. Bastani, A. Sungu, H. Ge, Ö. Kabakçı, R. Mariman. Link SSRN zwraca 403)*
+Eksperyment z liceistami na matematyce, prawie 1000 uczniów. Po odebraniu dostępu grupa z „gołym” czatem miała o 17% niższe oceny niż ci, którzy nigdy go nie mieli;
+zabezpieczenia wersji „korepetytor” (podpowiedzi zamiast gotowca) w dużej mierze to złagodziły. Że uczniowie przeceniali swoją naukę i że chodziło o jedną szkołę w Turcji, podają
+wyniki wyszukiwania, nie streszczenie. Zbadano matematykę.
 *Dla Trurla:* mocny powód, by **nie dawać gotowców** tam, gdzie celem jest nauka.
 
 **14. To Trust or to Think** — Buçinca, Malaya, Gajos, CSCW 2021. https://arxiv.org/abs/2102.09692
-199 osób. „Wymuszacze myślenia” (np. najpierw własna odpowiedź, potem podpowiedź AI) zmniejszały ślepe poleganie na AI lepiej niż same wyjaśnienia,
+*(otwarte, arXiv, luty 2021; konferencja CSCW 2021 wg wyników wyszukiwania i DOI)* 199 osób. „Wymuszacze myślenia” (np. najpierw własna odpowiedź, potem podpowiedź AI) zmniejszały ślepe poleganie na AI lepiej niż same wyjaśnienia,
 ale ludzie oceniali je najgorzej, a zyskali głównie ci, którzy lubią myśleć. *Dla Trurla:* zachęcać do własnej próby przed odpowiedzią AI, z umiarem.
 
-**15. Navigating the Jagged Technological Frontier** — Dell'Acqua i in., 2023 (później w *Organization Science*). https://papers.ssrn.com/abstract=4573321
-758 konsultantów BCG. Przy zadaniach „w zasięgu” AI byli szybsi i lepsi; przy zadaniu spoza zasięgu o 19% rzadziej mieli poprawny wynik, a ich uzasadnienia brzmiały przekonująco.
+**15. Navigating the Jagged Technological Frontier** — Dell'Acqua, McFowland, Mollick, Lifshitz-Assaf, Kellogg, Rajendran, Krayer, Candelon, Lakhani (Harvard Business School, Wharton, MIT Sloan, Warwick, BCG), roboczy raport HBS 24-013, 2023. https://papers.ssrn.com/abstract=4573321 (czytałem kopię PDF na mitsloan.mit.edu)
+*(otwarte, pełny tekst)* 758 konsultantów BCG (ok. 7% konsultantów na tym poziomie). Przy 18 zadaniach „w zasięgu” AI byli o 12,2% skuteczniejsi i o 25,1% szybsi, z lepszą jakością (ponad 40%);
+przy zadaniu spoza zasięgu o **19 punktów procentowych** rzadziej mieli poprawny wynik (84,5% w grupie bez AI; 60% i 70% w grupach z AI), a jakość ich uzasadnień oceniano wyżej. (Uwaga: wersja robocza, nie po recenzji; późniejsza wersja w *Organization Science* wg wyników wyszukiwania.)
 Jedna firma, model GPT-4 z 2023 r. *Dla Trurla:* obraz „poszarpanej granicy” (AI raz świetne, raz nie) jest prostym wytłumaczeniem, czemu trzeba **testować**, a nie zakładać.
 
 **16. Generatywna sztuczna inteligencja w polskiej szkole** — NASK (red. Jacek Pyżalski), 2025. https://cyberprofilaktyka.pl/publikacje/Raport-generatywnaAI.pdf
-Badanie nauczycieli klas 4–8: główne motywacje to oszczędność czasu (55%) i ciekawość (51%) (liczby z omówienia w wynikach wyszukiwania, nie z pełnego raportu).
-*Dla Trurla:* polski odbiorca zaczyna od „oszczędzę czas”, więc droga musi szybko pokazać też korzyść.
+*(otwarte, pełny tekst)* NASK – Państwowy Instytut Badawczy, red. nauk. Jacek Pyżalski (UAM), 2025. Wywiady z 20 nauczycielami intensywnie używającymi AI w szkołach podstawowych
+oraz badanie ankietowe na reprezentatywnej próbie 995 nauczycieli klas 4–8. Autorzy podkreślają, że temat jest nowy, a badania mają charakter wstępny. Z wywiadów: barierą bywa brak dostępu do narzędzi
+i niepewność co do wpływu AI na nauczanie. Ankieta: ok. 55–57% nauczycieli nie używało generatywnej AI prywatnie (kobiety 57%, mężczyźni 55%).
+**Poprawka:** „55% oszczędność czasu i 51% ciekawość”, które podałem wcześniej jako wynik NASK, to w raporcie cytat z innego badania (Skjuve i in. 2024, wcześni użytkownicy ChatGPT), a nie wyniki nauczycieli.
+*Dla Trurla:* polski nauczyciel często dopiero zaczyna i potrzebuje prostego wejścia oraz jasnej informacji o ograniczeniach AI.
 
 ### Grupa 4: nauka przez doświadczenie
-**17. Kolb: cykl uczenia się z doświadczenia** (1984); omówienie: Simply Psychology. https://www.simplypsychology.org/learning-kolb.html
-Cztery kroki: doświadczenie → refleksja → wniosek → próba; uczący się wraca do początku z nową wiedzą. Model bywa krytykowany jako uproszczony. (Źródło wtórne, nie sama książka.)
+**17. Kolb: cykl uczenia się z doświadczenia** (książka 1984; Inwentarz Stylów Uczenia się 1976); omówienie: Saul McLeod, Simply Psychology. https://www.simplypsychology.org/learning-kolb.html
+*(otwarte, źródło wtórne; druga połowa strony przeczytana tylko w streszczeniu)* Cztery kroki: konkretne doświadczenie → refleksja → pojęcia → aktywne próby; uczący się wraca do początku z nową wiedzą.
+Krytyka na stronie: cykl zbyt liniowy, pomija kontekst społeczny i kulturowy, słabe dowody na „style uczenia się”.
 *Dla Trurla:* gotowy rytm ćwiczenia: zrób, przyjrzyj się, wyciągnij zasadę, spróbuj inaczej.
 
 **18. The Role of Tutoring in Problem Solving** — Wood, Bruner, Ross, *Journal of Child Psychology and Psychiatry*, 1976. https://pubmed.ncbi.nlm.nih.gov/932126/
-Początek pojęcia „rusztowania” (scaffolding): tymczasowa pomoc, która upraszcza zadanie, utrzymuje cel i z czasem znika. Pełnego tekstu nie czytałem; cechy rusztowania pochodzą z opracowań.
+*(nie otwarte: PubMed wymaga ciasteczek; potwierdzono tylko cytowanie: tom 17, s. 89–100, 1976, na stronie historycznej buffalo.edu o rusztowaniu)*
+Początek pojęcia „rusztowania” (scaffolding): tymczasowa pomoc dorosłego. Wg opracowania: pozyskanie zainteresowania, ograniczenie wyborów, utrzymanie celu, podkreślenie kluczowych elementów, kontrola frustracji, pokazanie sposobu działania. Cechy z opracowań, nie z samego artykułu.
 *Dla Trurla:* Trurl ma pomagać więcej na początku i **z czasem się wycofywać**; to sedno drogi.
 
 **19. Project-based learning** — Krajcik i Blumenfeld, w: *Cambridge Handbook of the Learning Sciences*, 2006. https://www.cambridge.org/core/books/cambridge-handbook-of-the-learning-sciences/projectbased-learning/355AA45D92D7FCD5D312FD1C343FDBB2
-Rozdział o nauce przez prawdziwy projekt. Widziałem tylko stronę wydawcy, treści nie czytałem. *Dla Trurla:* uzasadnienie zasady „jeden projekt od początku do końca”.
+*(nie otwarte: serwer wydawcy zwrócił błąd 500; opis z wyników wyszukiwania)* Rozdział o nauce przez prawdziwy projekt. *Dla Trurla:* uzasadnienie zasady „jeden projekt od początku do końca”.
 
 Razem: **19 źródeł** (grupa 1: 6, grupa 2: 4, grupa 3: 6, grupa 4: 3).
 
@@ -112,7 +127,7 @@ Razem: **19 źródeł** (grupa 1: 6, grupa 2: 4, grupa 3: 6, grupa 4: 3).
 **Częste błędy początkujących**
 - Traktowanie odpowiedzi jak prawdy, brak sprawdzania (Lee, Dell'Acqua).
 - Niejasny cel i polecenia „na hasło” (Subramonyam).
-- Przecenianie, ile się nauczyli, bo AI zrobiło za nich (Bastani).
+- Poleganie na AI zamiast własnej nauki: po odebraniu AI wyniki spadają (Bastani; przecenianie własnej nauki tylko wg wyników wyszukiwania).
 - Oddawanie AI także tego, co powinni zrobić sami (ramy AI Fluency: Delegation).
 - Używanie AI tam, gdzie jest słabe, bo jego granica możliwości jest nierówna (Dell'Acqua).
 
@@ -127,7 +142,7 @@ Razem: **19 źródeł** (grupa 1: 6, grupa 2: 4, grupa 3: 6, grupa 4: 3).
 - Większe zaufanie do AI wiąże się z mniejszym myśleniem krytycznym; większa wiara w siebie z większym (Lee; dane z samooceny).
 - Przekonujący ton to nie dowód poprawności (Dell'Acqua).
 - Wymuszone myślenie pomaga, lecz jest niepopularne (Buçinca).
-- Ograniczenia: wiele badań dotyczy dorosłych, jednej szkoły albo jednego modelu z 2023 r.; modele się zmieniają.
+- Ograniczenia: wiele badań dotyczy dorosłych, jednej firmy, jednego przedmiotu albo jednego modelu z 2023 r.; modele się zmieniają.
 
 ## 4. Droga: trzy warianty
 
