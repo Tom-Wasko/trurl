@@ -8,7 +8,7 @@ Trurl ma dorosły ton, pytania z sensownymi opcjami, pełny wygląd (pasek, pane
 
 ## Kryteria sukcesu (zatwierdzone przez szefa)
 - [x] Pytania z 3–4 opcjami, dorosły ton
-- [ ] Test symulacji 7/7 po zmianach
+- [x] Test symulacji 7/7 po zmianach
 - [ ] Pasek z etapem i postępem
 - [ ] Panel z mapą projektu
 - [ ] Motyw lawenda/krem, jasny i ciemny
