@@ -16,7 +16,7 @@ function kontekst(kat) {
   const plan = czytaj(path.join(kat, 'trurl', 'plan.md'));
   if (plan === null) {
     return 'Trurl: w tym folderze nie ma jeszcze projektu (brak trurl/plan.md). ' +
-      'Przywitaj się krótko i powiedz uczniowi, że żeby zacząć, wystarczy wpisać /trurl.';
+      'Przywitaj się krótko i powiedz uczniowi, że żeby zacząć, wystarczy wpisać słowo trurl (bez ukośnika).';
   }
   let etap = 'Pomysł', pomoc = 0;
   try {
@@ -30,7 +30,7 @@ function kontekst(kat) {
   const nast = pierwszaLinia(zadania, /^\s*[-*]\s*\[ \]\s*(.+)$/m) || 'brak zadań do zrobienia';
   return 'Trurl: projekt ucznia już istnieje. Cel: ' + celBezKropki + '. Etap: ' + etap + '. Następne zadanie: ' + nast +
     '. Licznik pomocy: ' + pomoc + '. Pliki: trurl/plan.md, trurl/zadania.md, trurl/decyzje.md, trurl/stan.json. ' +
-    'Przywitaj się krótko i zaproponuj /dalej (kolejne zadanie), /sprawdz (sprawdzenie kryteriów) albo /trurl (gdzie jesteśmy).';
+    'Przywitaj się krótko i powiedz, że wystarczy wpisać słowo: dalej (kolejne zadanie), sprawdz (sprawdzenie kryteriów) albo trurl (gdzie jesteśmy). Bez ukośnika.';
 }
 
 let wej = '';

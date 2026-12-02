@@ -89,3 +89,17 @@ https://code.claude.com/docs/en/plugins). Czy samo `/trurl`, `/dalej`, `/sprawdz
 **Propozycje (poza zakresem):** aliasy poleceń bez prefiksu; sprawdzenie, czy AskUserQuestion działa bez wpisu w `allowed-tools` (w dokumentacji niepotwierdzone);
 test na Windows PowerShell i na Macu polecenia otwierania strony; zwiększenie licznika `pomoc` jest wykonywane przez Claude, więc warto je przejrzeć w próbie.
 **Commity:** patrz `git log` gałęzi `worktree-podroz-01-interfejs`.
+
+## Poprawka 1: polecenia bez ukośnika
+**Stan:** gotowe (ukośnik w trybie interaktywnym: niesprawdzone, uczeń pisze same słowa)
+**Zmienione pliki:** `plugin/hooks/polecenie.js` (nowy), `plugin/hooks/hooks.json` (UserPromptSubmit), `plugin/hooks/start.js`, `plugin/skills/{trurl,dalej,sprawdz}/SKILL.md`, `plugin/README.md`. `testy/symulacja.py` nietknięty.
+**Dokumentacja** (https://code.claude.com/docs/en/hooks, z podsumowania): UserPromptSubmit dostaje pole `prompt` i działa też dla wiadomości z ukośnikiem; kontekst przez `hookSpecificOutput.additionalContext`.
+Czy nieznane `/trurl` w trybie interaktywnym dociera do hooka: **nie znaleziono w dokumentacji**, więc uczeń ma pisać same słowa (`trurl`, `dalej`, `sprawdz`) i tak jest komunikowane w hooku startowym, skillach i README (pełne `/trurl:…` tylko jako zapas w README).
+**Dowód:**
+- `echo '{"prompt":"dalej"}' | node plugin/hooks/polecenie.js` → `{"hookSpecificOutput":{"hookEventName":"UserPromptSubmit","additionalContext":"Uczeń wywołał polecenie dalej: wykonaj skill trurl:dalej teraz (użyj narzędzia Skill), ..."}}`
+- warianty `/Trurl`, `  SPRAWDŹ `, `start` → polecenia `trurl`, `sprawdz`, `trurl`; `dalej proszę` i `/trurl:dalej` → brak wyjścia (zwykła wiadomość).
+- `claude -p --plugin-dir plugin "trurl"` w pustym folderze poza gitem → „Cześć, jestem Trurl... Zrobimy razem Twój projekt... **Co chcesz zrobić?**” (zaczyna rozmowę startową).
+- `claude -p --plugin-dir plugin "Dalej"` (bez planu) → „Nie widzę jeszcze Twojego projektu... wpisz samo słowo **trurl**, bez ukośnika.”
+- `claude plugin validate plugin` → `✔ Validation passed`.
+**Decyzje:** słowo `start` też uruchamia skill trurl; dopasowanie tylko całej wiadomości (kropka, wykrzyknik i spacje na końcu ignorowane); „dalej proszę” celowo nie jest poleceniem.
+**Do próby szefa:** czy w interaktywnym trybie samo słowo `trurl` zawsze uruchamia skill (w `-p` tak) i czy okienka w trakcie wyglądają dobrze.

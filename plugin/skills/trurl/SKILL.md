@@ -31,12 +31,12 @@ Cel: w ok. 10 minut od pomysłu do pierwszego szkicu w przeglądarce. Nie wyręc
    dopasowany do celu. Otwórz go w przeglądarce: na Windows `start "" index.html`, na macOS `open index.html`, na Linuksie `xdg-open index.html`.
    Jeśli system poprosi o zgodę na uruchomienie polecenia, wyjaśnij prosto: „Proszę o zgodę, żeby otworzyć stronę w przeglądarce. Wybierz »Tak«.”
 7. **Zamknięcie rozmowy.** Powiedz, na co ma spojrzeć w szkicu (2–3 rzeczy), zapytaj okienkiem, jak mu się podoba (dobry początek / chcę coś zmienić),
-   zapisz jego odpowiedź w `trurl/decyzje.md`, ustaw w `stan.json` etap `Budowa` i powiedz, że kolejne zadanie zrobicie przez `/dalej`.
+   zapisz jego odpowiedź w `trurl/decyzje.md`, ustaw w `stan.json` etap `Budowa` i powiedz, że kolejne zadanie zrobicie, gdy uczeń wpisze słowo „dalej”.
 
 Zasady: nie rób całości za ucznia; jedno pytanie naraz; po dwóch nieudanych próbach ucznia (np. dwa razy nie umie sformułować celu) pomóż wprost
 i zwiększ `pomoc` w `stan.json` o 1. Nie zbieraj żadnych danych osobowych.
 
 ## Gdzie jesteśmy (jest plan)
 Przeczytaj `trurl/plan.md`, `trurl/zadania.md`, `trurl/stan.json` i ostatnie wpisy `trurl/decyzje.md`. Powiedz krótko (kilka zdań):
-cel, etap, ile zadań zrobionych z ilu, jakie jest następne zadanie. Zapytaj okienkiem, co robimy: `/dalej` (następne zadanie),
-`/sprawdz` (sprawdzenie kryteriów), zmiana planu. Jeśli uczeń chce zmienić plan, zmieniaj plik dopiero po jego decyzji i dopisz ją do `trurl/decyzje.md`.
+cel, etap, ile zadań zrobionych z ilu, jakie jest następne zadanie. Zapytaj okienkiem, co robimy: „dalej” (następne zadanie),
+„sprawdz” (sprawdzenie kryteriów), zmiana planu. Uczeń wpisuje same słowa, bez ukośnika. Jeśli uczeń chce zmienić plan, zmieniaj plik dopiero po jego decyzji i dopisz ją do `trurl/decyzje.md`.
