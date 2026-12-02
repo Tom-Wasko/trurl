@@ -7,7 +7,7 @@ Alfa na 07.12: koleżanka na swoim komputerze (konto szkolne) sama instaluje Tru
 Trurl ma dorosły ton, pytania z sensownymi opcjami, pełny wygląd (pasek, panel, motyw jasny i ciemny) i instalację od zera.
 
 ## Kryteria sukcesu (zatwierdzone przez szefa)
-- [ ] Pytania z 3–4 opcjami, dorosły ton
+- [x] Pytania z 3–4 opcjami, dorosły ton
 - [ ] Test symulacji 7/7 po zmianach
 - [ ] Pasek z etapem i postępem
 - [ ] Panel z mapą projektu
@@ -19,7 +19,7 @@ Trurl ma dorosły ton, pytania z sensownymi opcjami, pełny wygląd (pasek, pane
 ## Wątki
 | Wątek | Kto | Plik | Stan |
 |---|---|---|---|
-| ton (Z11) | Klapek | (bez pliku) | w toku |
+| ton (Z11) | Klapek | (bez pliku) | scalony 02.12 (test 7/7) |
 | wyglad (Z10, Z8) | wyko | `watek-wyglad.md` | w toku |
 | proba (Z4) | szef + koleżanka, Klapek notuje | (bez pliku) | 07.12 |
 | krytyka (Z12) | Klapek | `wiedza/krytyka-alfy.md` | po 07.12 |

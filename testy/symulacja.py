@@ -14,7 +14,8 @@ UCZEN = [
     'Lista zadań pasuje, zapisz pliki i zrób szkic. Nie otwieraj przeglądarki.',
     'Szkic to dobry początek.',
     'dalej',
-    'Wybieram Twoją rekomendację. Nie otwieraj przeglądarki, tylko powiedz, co sprawdzić.',
+    'Nie mam własnego pomysłu. Biorę opcję, którą polecasz, bo wydaje się najbardziej przydatna. Zrób zadanie. Nie otwieraj przeglądarki, tylko powiedz, co sprawdzić.',
+    'Tak, biorę opcję numer 1 (polecaną), bo jest najbardziej przydatna. Wykonaj zadanie teraz. Nie otwieraj przeglądarki, tylko powiedz, co sprawdzić.',
     'Sprawdziłem, jest dobrze, zaliczam.',
 ]
 

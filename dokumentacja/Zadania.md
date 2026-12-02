@@ -5,7 +5,6 @@ czyści Archi na końcu podróży (trafiają do podsumowania). -->
 Następny numer: Z13
 
 ## W toku
-- Z11 · Poprawki z próby szefa 02.12: pytania Trurla mają 3–4 sensowne, różne opcje (nie tylko „rekomendacja albo napisz sam”); ton mniej dziecinny, jak do dorosłego partnera.
 - Z10 · Alfa, wygląd i instalacja: motyw w lawendzie i kremie, pasek z etapem, panel z mapą projektu, instalacja w kilku krokach (marketplace w repo + krótka instrukcja). Razem z Z8 (02/wyglad).
 - Z8 · README: dobra instrukcja instalacji Claude Code dla uczniów liceum szefa (dostęp przez szkołę) i alternatywy dla innych (własny plan, inne drogi); prosto, krok po kroku.
 
@@ -16,6 +15,7 @@ Następny numer: Z13
 ## Zaplanowane
 
 ## Zrobione w tej podróży
+- Z11 · Poprawki z próby szefa 02.12: pytania Trurla mają 3–4 sensowne, różne opcje (nie tylko „rekomendacja albo napisz sam”); ton mniej dziecinny, jak do dorosłego partnera.
 
 ## Odłożone
 <!-- Z powodem. -->
