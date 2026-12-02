@@ -7,8 +7,8 @@ Pierwsza działająca wersja Trurla jako plugin do Claude Code: rozmowa startowa
 potem wygląd i łatwa instalacja (Z10). 07.12 koleżanka robi z Trurlem swoją stronę, szef obok (Z4).
 
 ## Kryteria sukcesu (zatwierdzone przez szefa)
-- [ ] `/trurl` prowadzi rozmowę i zapisuje plan
-- [ ] `/dalej` robi zadanie z podglądem i decyzją
+- [x] `/trurl` prowadzi rozmowę i zapisuje plan
+- [x] `/dalej` robi zadanie z podglądem i decyzją
 - [ ] Próba szefa na żywo bez blokad
 - [ ] Motyw, pasek i panel z mapą
 - [ ] Instalacja w kilku krokach
@@ -17,7 +17,7 @@ potem wygląd i łatwa instalacja (Z10). 07.12 koleżanka robi z Trurlem swoją 
 ## Wątki
 | Wątek | Kto | Plik | Stan |
 |---|---|---|---|
-| rdzen (Z9) | wyko-trurl-01-interfejs (kontynuacja) | `watek-rdzen.md` | scalony 19:50; próba szefa w toku |
+| rdzen (Z9) | wyko-trurl-01-interfejs (kontynuacja) | `watek-rdzen.md` | scalony z poprawką 1 (krótkie słowa); test symulacji 7/7; próba szefa w toku |
 | wyglad (Z10) | ten sam wyko | `watek-wyglad.md` (jutro) | czeka na próbę szefa |
 | proba (Z4) | szef + Klapek | notatki w `Stan.md` | czeka na rdzeń |
 

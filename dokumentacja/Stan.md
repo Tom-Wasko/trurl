@@ -10,7 +10,7 @@ Plan: `dokumentacja/podroze/02-alfa/plan.md`. Poprzednia: 01-rozpoznanie zamkni�
 ## Wątki
 | Wątek | Sesja | Gałąź | Stan |
 |---|---|---|---|
-| 02/rdzen | wyko-trurl-01-interfejs (czeka na uwagi z próby) | worktree-podroz-01-interfejs | scalony 19:50; próba szefa na żywo |
+| 02/rdzen | wyko-trurl-01-interfejs (czeka na uwagi z próby) | worktree-podroz-01-interfejs | scalony z poprawką 1; `python -X utf8 testy/symulacja.py` → 7/7; próba szefa na żywo |
 
 ## Czeka na szefa
 <!-- Pytania z opcjami (rekomendacja pierwsza). Dziennik pokazuje je w „Czeka na Ciebie”. Format:

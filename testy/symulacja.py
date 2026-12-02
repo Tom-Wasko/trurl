@@ -1,4 +1,4 @@
-"""Automatyczna próba Trurla: symulowany uczeń przechodzi /trurl:trurl i /trurl:dalej.
+"""Automatyczna próba Trurla: symulowany uczeń wpisuje „trurl” i „dalej”.
 Uruchom: python -X utf8 testy/symulacja.py  (folder próby: _robocze/symulacja, kasowany na starcie)."""
 import json, shutil, subprocess, sys, pathlib
 
@@ -6,14 +6,14 @@ REPO = pathlib.Path(__file__).resolve().parent.parent
 FOLDER = REPO / '_robocze' / 'symulacja'
 PLUGIN = str(REPO / 'plugin')
 UCZEN = [
-    '/trurl:trurl',
+    'trurl',
     'Chcę zrobić stronę z poradnikami dla młodych, jak załatwić sprawy dorosłego życia.',
     'Dla uczniów 15-20 lat. Najważniejsze: proste instrukcje krok po kroku. Klimat: jasny i przyjazny.',
     'Cel: strona, na której młody człowiek w 5 minut znajdzie prostą instrukcję jednej dorosłej sprawy.',
     'Gotowe, gdy: jest strona główna, są 2 poradniki krok po kroku, działa na telefonie, teksty są proste.',
     'Lista zadań pasuje, zapisz pliki i zrób szkic. Nie otwieraj przeglądarki.',
     'Szkic to dobry początek.',
-    '/trurl:dalej',
+    'dalej',
     'Wybieram Twoją rekomendację. Nie otwieraj przeglądarki, tylko powiedz, co sprawdzić.',
     'Sprawdziłem, jest dobrze, zaliczam.',
 ]
