@@ -2,22 +2,19 @@
 <!-- Zadanie = linia `- Z<n> · treść`. Numer kolejny, nigdy nie używany ponownie (zostaje przy przeniesieniu
 i odłożeniu). W toku = ktoś teraz nad nim pracuje; Następnie = rozplanowane w podróży; Zrobione w tej podróży
 czyści Archi na końcu podróży (trafiają do podsumowania). -->
-Następny numer: Z9
+Następny numer: Z11
 
 ## W toku
-- Z6 · Zarys Trurla z dogłębnej rozmowy z szefem: dla kogo, sytuacja użycia, pierwsze minuty, czego się uczy, ton, granice, forma (01/zarys, Klapek).
+- Z9 · Alfa, rdzeń: plugin Trurl z rozmową startową (`/trurl`: cel, kryteria, zadania w plikach ucznia) i pracą nad zadaniami (`/dalej`, `/sprawdz`: podgląd, decyzja ucznia, odhaczanie). (02/rdzen)
 
 ## Następnie
+- Z10 · Alfa, wygląd i instalacja: motyw w lawendzie i kremie, pasek z etapem, panel z mapą projektu (nazwy etapów w stylu Trurla od szefa), instalacja w kilku krokach (marketplace w repo + krótka instrukcja). (02/wyglad)
+- Z4 · Próba alfy: koleżanka robi z Trurlem swoją stronę, szef obok (07.12); uwagi jednym zadaniem poprawek. Opis jej projektu: `C:/Users/PC/cyberiada/opis.txt` (nie kopiować do repo).
 
 ## Zaplanowane
-- Z3 · Wybór formy Trurla przez szefa (po Z1 i Z2) i plan pierwszej wersji.
-- Z4 · (po pierwszym pomyśle) Dopasowanie pod LIFELAB koleżanki: opis w `C:/Users/PC/cyberiada/opis.txt` (nie kopiować do publicznego repo bez zgody).
 - Z8 · README: dobra instrukcja instalacji Claude Code dla uczniów liceum szefa (dostęp przez szkołę) i alternatywy dla innych (własny plan, inne drogi); prosto, krok po kroku.
 
 ## Zrobione w tej podróży
-- Z2 · Próby interfejsu: co da się zmienić w Claude Code (motyw, pasek stanu, style odpowiedzi, pluginy i mody, polecenia, panele) kontra własna aplikacja na Claude Code (Agent SDK); małe prototypy w lawendzie i kremie; porównanie dla szefa. (01/interfejs)
-- Z1 · Research podobnych pomysłów (ok. 15–20 źródeł z odnośnikami: kursy AI dla początkujących, wdrażanie do narzędzi, nauka przez doświadczenie) i definicja „drogi” od magicznego pudełka do świadomej pracy z AI; raport w `dokumentacja/wiedza/`, droga do akceptacji szefa. (01/research; droga czeka na akceptację szefa)
-
 
 ## Odłożone
 <!-- Z powodem. -->
