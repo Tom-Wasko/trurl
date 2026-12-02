@@ -36,6 +36,8 @@
 - 2026-12-02 · Cała dzisiejsza praca (plan pierwszej wersji i prototyp rdzenia) wchodzi do podróży 01, którą zamykamy; podróż 02 to wersja alfa.
 - 2026-12-02 · Uwaga z próby: pytania Trurla mają mieć więcej sensownych opcji, nie tylko „jak mówi model albo napisz sam”; Trurl traktuje ucznia trochę zbyt dziecinnie (Z11).
 
+- 2026-12-02 · Na koniec podróży 02: krytyka wartości dydaktycznej i ryzyka zniechęcenia ucznia, oparta na nowym researchu (Z12).
+
 ## Klapka
 - 2026-12-02 · Alfa jako plugin `plugin/` (skille `trurl`, `dalej`, `sprawdz`, hook SessionStart); pliki ucznia w `trurl/` (plan, zadania, decyzje, stan.json); rdzeń i wygląd robi ten sam wyko (kontynuacja wątku interfejs).
 <!-- RRRR-MM-DD · decyzja „jak” jednym zdaniem. Szef może poprosić o zmianę. -->
