@@ -48,4 +48,9 @@ wyników wyszukiwania, nie pełnych tekstów. Linki pochodzą z wyników; w rapo
 **Decyzje, które podjąłem:** 19 źródeł (6/4/6/3 w grupach); trzy warianty: A szybka (3 etapy), B „cztery nawyki” (5 etapów, wg ram 4D), C rusztowanie (4 poziomy); rekomendacja B + elementy C, A jako szybki start.
 **Pytania do szefa:** (1) jedna droga czy dwie ścieżki (krótka i pełna)? (2) nazwy etapów wg „4D” Anthropic (CC BY-NC-SA) czy własne? (3) ile „wymuszania” własnej próby? (4) czy Trurl sam rozpoznaje poziom, czy wybiera go osoba?
 **Propozycje (poza zakresem):** przed publikacją sprawdzić ręcznie 3–4 kluczowe źródła (AI Fluency, Bastani, Lee, MEN); rozważyć licencję materiałów 4D, jeśli Trurl będzie komercyjny.
+**Poprawka 1:** rebase na main; źródła otwarte przez `web-fetch`: **15 z 19** sprawdzonych (nr 13 tylko streszczenie, nr 17 częściowo), **4 nie do otwarcia** (UNESCO 403/404, Long–Magerko brak serwera, Wood–Bruner–Ross PubMed wymaga ciasteczek, Krajcik 500).
+Najważniejsze zmiany: liczby NASK 55%/51% to cytat z innego badania (Skjuve 2024), nie wynik NASK (NASK: 995 nauczycieli + 20 wywiadów); poradnik MEN z 2023 (nie 2025–26);
+AI Fluency: 14 lekcji, 4 godz. (nie 12 i 3–4); Google: kurs „Introduction to AI”, 1 godz. wg nagłówka, 86 min wg modułów; Dell'Acqua: 19 punktów procentowych (poprawione z „19%”);
+repozytorium kursów Anthropic zarchiwizowane; Subramonyam: brak „CHI 2024” na stronie arXiv; Bastani: „przecenianie nauki” i „jedna szkoła” niepotwierdzone w streszczeniu; Amershi: cztery fazy niepotwierdzone na stronie.
+Link UNESCO zmieniony na unesdoc (403), kopia MIT RAISE ma 404. Zrobione przez 3 wywołania `web-fetch` i `pdftotext` na zapisanych PDF-ach (Lee, NASK, AI4K12, Dell'Acqua).
 **Commity:** patrz `git log` gałęzi worktree-podroz-01-research (commit „Research: droga do świadomej pracy z AI”).
