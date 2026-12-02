@@ -7,11 +7,11 @@ Następny numer: Z8
 ## W toku
 - Z1 · Research podobnych pomysłów (ok. 15–20 źródeł z odnośnikami: kursy AI dla początkujących, wdrażanie do narzędzi, nauka przez doświadczenie) i definicja „drogi” od magicznego pudełka do świadomej pracy z AI; raport w `dokumentacja/wiedza/`, droga do akceptacji szefa. (01/research, wyko)
 - Z6 · Zarys Trurla z dogłębnej rozmowy z szefem: dla kogo, sytuacja użycia, pierwsze minuty, czego się uczy, ton, granice, forma (01/zarys, Klapek).
+- Z2 · Próby interfejsu: co da się zmienić w Claude Code (motyw, pasek stanu, style odpowiedzi, pluginy i mody, polecenia, panele) kontra własna aplikacja na Claude Code (Agent SDK); małe prototypy w lawendzie i kremie; porównanie dla szefa. (01/interfejs, wyko)
 
 ## Następnie
 
 ## Zaplanowane
-- Z2 · Próby interfejsu: co da się zmienić w Claude Code (motyw, pasek stanu, style odpowiedzi, pluginy i mody, polecenia, panele) kontra własna aplikacja na Claude Code (Agent SDK); małe prototypy w lawendzie i kremie; porównanie dla szefa.
 - Z3 · Wybór formy Trurla przez szefa (po Z1 i Z2) i plan pierwszej wersji.
 - Z4 · (po pierwszym pomyśle) Dopasowanie pod LIFELAB koleżanki: opis w `C:/Users/PC/cyberiada/opis.txt` (nie kopiować do publicznego repo bez zgody).
 
