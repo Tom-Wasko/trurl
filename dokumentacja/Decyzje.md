@@ -18,8 +18,11 @@
 - 2026-12-02 · Zarys: po drodze osoba umie (priorytet): 1. sama wyznacza cel i plan oraz sprawdza wyniki AI, 2. decyduje sama, 3. rozumie, czym AI jest.
 - 2026-12-02 · Zarys: pierwsze 10 minut to od razu własny pomysł: Trurl pyta „co chcesz zrobić?” i pytaniami prowadzi do celu; pierwszy efekt w ok. 10 minut.
 - 2026-12-02 · Zarys: ton to konstruktor-mentor z Lema: lekko żartobliwy, nawiązuje do Cyberiady, bez przesady; na „Ty”, krótko, ciepło.
-- 2026-12-02 · Zarys: wymuszanie samodzielnego myślenia szef chciałby mocne, ale uważa, że to ryzykowne (do ustalenia, jak to połączyć).
 - 2026-12-02 · Zarys, granice: Trurl nie robi całości za ucznia, nie wymaga wiedzy technicznej, nie zbiera danych ucznia; gdy potrzebuje zezwolenia, prosi ucznia i tłumaczy, jak je dać. (Zakazu pomocy przy zadaniach domowych szef nie wybrał.)
+- 2026-12-02 · Zarys: wymuszanie samodzielnego myślenia mocne na początku (cel, plan, sprawdzanie), słabnie, gdy uczeń sobie radzi; po 2 nieudanych próbach Trurl zawsze pomaga.
+- 2026-12-02 · Zarys, dostęp: szkoła szefa daje uczniom dostęp do Claude, ale Trurl ma być dostępny dla wszystkich. README musi mieć dobrą instrukcję instalacji Claude Code dla uczniów liceum szefa i alternatywy dla innych (Z8, później).
+- 2026-12-02 · Zarys: etapy drogi mają własne, polskie nazwy w stylu Trurla (inspirowane 4D, bez licencji i żargonu).
+- 2026-12-02 · Zarys: postęp widać na mapie drogi z etapami (gdzie jestem, co umiem, co dalej); etap zalicza coś widocznego w projekcie.
 
 ## Klapka
 <!-- RRRR-MM-DD · decyzja „jak” jednym zdaniem. Szef może poprosić o zmianę. -->

@@ -2,7 +2,7 @@
 <!-- Zadanie = linia `- Z<n> · treść`. Numer kolejny, nigdy nie używany ponownie (zostaje przy przeniesieniu
 i odłożeniu). W toku = ktoś teraz nad nim pracuje; Następnie = rozplanowane w podróży; Zrobione w tej podróży
 czyści Archi na końcu podróży (trafiają do podsumowania). -->
-Następny numer: Z8
+Następny numer: Z9
 
 ## W toku
 - Z6 · Zarys Trurla z dogłębnej rozmowy z szefem: dla kogo, sytuacja użycia, pierwsze minuty, czego się uczy, ton, granice, forma (01/zarys, Klapek).
@@ -16,6 +16,8 @@ Następny numer: Z8
 
 ## Zrobione w tej podróży
 - Z1 · Research podobnych pomysłów (ok. 15–20 źródeł z odnośnikami: kursy AI dla początkujących, wdrażanie do narzędzi, nauka przez doświadczenie) i definicja „drogi” od magicznego pudełka do świadomej pracy z AI; raport w `dokumentacja/wiedza/`, droga do akceptacji szefa. (01/research; droga czeka na akceptację szefa)
+
+- Z8 · README: dobra instrukcja instalacji Claude Code dla uczniów liceum szefa (dostęp przez szkołę) i alternatywy dla innych (własny plan, inne drogi); prosto, krok po kroku.
 
 ## Odłożone
 <!-- Z powodem. -->
