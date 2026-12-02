@@ -12,14 +12,14 @@ a równolegle w rozmowie z szefem spisać zarys Trurla (Z6). Oba wyniki zasilą 
 - [ ] Strona raportu do czytania na telefonie
 - [ ] Zarys Trurla spisany i zatwierdzony
 - [ ] Droga zaakceptowana przez szefa
-- [ ] Porównanie: Claude Code a własna aplikacja
+- [x] Porównanie: Claude Code a własna aplikacja
 - [ ] Dwa prototypy w lawendzie i kremie
 
 ## Wątki
 | Wątek | Kto | Plik | Stan |
 |---|---|---|---|
 | research | wyko | `watek-research.md` | scalony (15/19 źródeł sprawdzonych) |
-| interfejs | wyko | `watek-interfejs.md` | w toku |
+| interfejs | wyko | `watek-interfejs.md` | scalony; prototyp Claude Code do próby na żywo |
 | zarys | Klapek | `watek-zarys.md` | w toku |
 
 ## Podsumowanie

@@ -1,16 +1,16 @@
 # Stan
 <!-- Jedyne „teraz” projektu. Pisze Archi; Pomocnik tylko w sekcji „Od Pomocnika”. -->
-Klapek żył: 2026-12-02 18:56
+Klapek żył: 2026-12-02 19:01
 Tryb: komp
 
 ## Podróż
-01-rozpoznanie (start 2026-12-02, komp): Z1 research scalony, Z2 interfejs w tle, Z6 zarys w rozmowie z szefem. Plan: `dokumentacja/podroze/01-rozpoznanie/plan.md`.
+01-rozpoznanie (start 2026-12-02, komp): Z1 research scalony, Z2 interfejs scalony, Z6 zarys w rozmowie z szefem. Plan: `dokumentacja/podroze/01-rozpoznanie/plan.md`.
 
 ## Wątki
 | Wątek | Sesja | Gałąź | Stan |
 |---|---|---|---|
 | 01/research | — | — | scalony 18:55 (15/19 źródeł sprawdzonych), sesja zamknięta |
-| 01/interfejs | wyko-trurl-01-interfejs | worktree-podroz-01-interfejs | w toku (Z2) |
+| 01/interfejs | wyko-trurl-01-interfejs (czeka, na ewentualną kontynuację) | worktree-podroz-01-interfejs | scalony 19:01; styl, polecenia i mod niesprawdzone na żywo |
 | 01/zarys | Klapek | main | w toku |
 
 ## Czeka na szefa
