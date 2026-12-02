@@ -4,7 +4,7 @@ Klapek żył: 2026-12-02 19:01
 Tryb: komp
 
 ## Podróż
-01-rozpoznanie (start 2026-12-02, komp): Z1 research scalony, Z2 interfejs scalony, Z6 zarys w rozmowie z szefem. Plan: `dokumentacja/podroze/01-rozpoznanie/plan.md`.
+01-rozpoznanie (start 2026-12-02, komp): Z1 research scalony, Z2 interfejs scalony, Z6 zarys w rozmowie z szefem. Plan: `dokumentacja/podroze/01-rozpoznanie/plan.md`. Strona researchu: https://claude.ai/artifact/DuPqrv871FULmQ2BEujFfX
 
 ## Wątki
 | Wątek | Sesja | Gałąź | Stan |

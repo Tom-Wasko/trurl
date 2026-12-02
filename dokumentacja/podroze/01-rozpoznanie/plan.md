@@ -9,7 +9,7 @@ a równolegle w rozmowie z szefem spisać zarys Trurla (Z6). Oba wyniki zasilą 
 ## Kryteria sukcesu (zatwierdzone przez szefa)
 - [x] Raport: 15–20 źródeł z odnośnikami
 - [x] 2–3 warianty drogi + rekomendacja
-- [ ] Strona raportu do czytania na telefonie
+- [x] Strona raportu do czytania na telefonie
 - [ ] Zarys Trurla spisany i zatwierdzony
 - [ ] Droga zaakceptowana przez szefa
 - [x] Porównanie: Claude Code a własna aplikacja
