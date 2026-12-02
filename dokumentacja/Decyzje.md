@@ -24,6 +24,8 @@
 - 2026-12-02 · Zarys: etapy drogi mają własne, polskie nazwy w stylu Trurla (inspirowane 4D, bez licencji i żargonu).
 - 2026-12-02 · Zarys: postęp widać na mapie drogi z etapami (gdzie jestem, co umiem, co dalej); etap zalicza coś widocznego w projekcie.
 - 2026-12-02 · Forma: aplikacja Claude Desktop onieśmiela, więc na start terminal. Docelowo własna aplikacja z dostępem do Claude Code (albo tylko wysyłająca mu polecenia) albo całkowity redesign terminala, jeśli możliwy; wybór szef zostawił Klapkowi. Próba prototypu na żywo później; Anthropic na razie nie pytamy o zgodę na logowanie.
+- 2026-12-02 · Główny cel (korekta): Trurl to przede wszystkim narzędzie dla ucznia do robienia jego projektu, które przy okazji uczy pracy z AI „trochę na sposób szefa”; warianty drogi z researchu są zbyt dydaktyczne.
+- 2026-12-02 · Termin: wersja alfa do 2026-12-07. Teraz dokładny plan i prototyp.
 
 ## Klapka
 <!-- RRRR-MM-DD · decyzja „jak” jednym zdaniem. Szef może poprosić o zmianę. -->
