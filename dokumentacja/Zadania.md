@@ -2,7 +2,7 @@
 <!-- Zadanie = linia `- Z<n> · treść`. Numer kolejny, nigdy nie używany ponownie (zostaje przy przeniesieniu
 i odłożeniu). W toku = ktoś teraz nad nim pracuje; Następnie = rozplanowane w podróży; Zrobione w tej podróży
 czyści Archi na końcu podróży (trafiają do podsumowania). -->
-Następny numer: Z7
+Następny numer: Z8
 
 ## W toku
 - Z1 · Research podobnych pomysłów (ok. 15–20 źródeł z odnośnikami: kursy AI dla początkujących, wdrażanie do narzędzi, nauka przez doświadczenie) i definicja „drogi” od magicznego pudełka do świadomej pracy z AI; raport w `dokumentacja/wiedza/`, droga do akceptacji szefa. (01/research, wyko)
@@ -19,4 +19,5 @@ Następny numer: Z7
 
 ## Odłożone
 <!-- Z powodem. -->
+- Z7 · Presety Trurla: gotowe projekty startowe do wyboru (np. strona o sobie, quiz). Szef 02.12: najpierw dowolny własny projekt, presety później.
 - Z5 · Inne subskrypcje AI niż Claude (szef 02.12: na razie tylko Claude Code).

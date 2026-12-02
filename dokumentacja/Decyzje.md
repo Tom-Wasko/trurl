@@ -12,6 +12,10 @@
 - 2026-12-02 · Dopasowanie pod projekt LIFELAB koleżanki (olimpiada ZwzT) po pierwszym pomyśle.
 - 2026-12-02 · Podróż 01: najpierw Z1 w tle, a w tym czasie dogłębna rozmowa z Klapkiem o zarysie Trurla.
 - 2026-12-02 · Research Z1: wszystkie cztery rodzaje źródeł (kursy, narzędzia z wdrażaniem, badania o rozumieniu AI, nauka przez doświadczenie); angielskie + polskie; raport .md + strona do czytania; droga w 2–3 wariantach z rekomendacją.
+- 2026-12-02 · Zarys: pierwsza grupa to uczeń liceum (zna ChatGPT, nie robił z AI własnego projektu); później funkcje dla twórców projektów (np. konkurs, olimpiada).
+- 2026-12-02 · Zarys: osoba używa Trurla sama, w domu, bez pomocy; ma być „idiotoodporny”. Koleżance (LIFELAB) szef raczej go zaprezentuje.
+- 2026-12-02 · Zarys: projekt to dowolny własny pomysł użytkownika (Trurl uczy metody, nie tematu); gotowe presety projektów później (Z7).
+- 2026-12-02 · Zarys: po drodze osoba umie (priorytet): 1. sama wyznacza cel i plan oraz sprawdza wyniki AI, 2. decyduje sama, 3. rozumie, czym AI jest.
 
 ## Klapka
 <!-- RRRR-MM-DD · decyzja „jak” jednym zdaniem. Szef może poprosić o zmianę. -->
