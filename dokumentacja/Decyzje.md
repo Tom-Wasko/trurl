@@ -10,6 +10,9 @@
 - 2026-12-02 · Research średni: ok. 15–20 źródeł z odnośnikami, jako kontekst i inspiracja, z definicją „drogi” do akceptacji szefa.
 - 2026-12-02 · Kolory: lekka lawenda, odcienie kremowe, delikatny styl; ciemny motyw opcjonalny.
 - 2026-12-02 · Dopasowanie pod projekt LIFELAB koleżanki (olimpiada ZwzT) po pierwszym pomyśle.
+- 2026-12-02 · Podróż 01: najpierw Z1 w tle, a w tym czasie dogłębna rozmowa z Klapkiem o zarysie Trurla.
+- 2026-12-02 · Research Z1: wszystkie cztery rodzaje źródeł (kursy, narzędzia z wdrażaniem, badania o rozumieniu AI, nauka przez doświadczenie); angielskie + polskie; raport .md + strona do czytania; droga w 2–3 wariantach z rekomendacją.
 
 ## Klapka
 <!-- RRRR-MM-DD · decyzja „jak” jednym zdaniem. Szef może poprosić o zmianę. -->
+- 2026-12-02 · Research robi jeden wyko (Sonnet) w tle, do jednego pliku `wiedza/research-droga.md`; Klapek z raportu robi stronę.
