@@ -39,11 +39,13 @@
 - **Klapek:** klapek-trurl
 
 ## Raport
-<!-- Pisze wyko na końcu. -->
-**Stan:** gotowe | częściowo | zablokowane
-**Zmienione pliki:**
-**Dowód:** `<komenda>` → `<ostatnie linie wyniku>`
-**Decyzje, które podjąłem:**
-**Pytania do szefa:**
-**Propozycje (poza zakresem):**
-**Commity:**
+**Stan:** gotowe (z zastrzeżeniem o otwieraniu źródeł)
+**Zmienione pliki:** `dokumentacja/wiedza/research-droga.md` (nowy), ten plik (raport).
+**Dowód:** `grep -c "https://" dokumentacja/wiedza/research-droga.md` → `19`; `grep -n "^## "` → sekcje 1–5 (najważniejsze, źródła, wnioski, droga, rekomendacja).
+**Zastrzeżenie:** nie miałem narzędzia WebFetch (agentów zakazano), więc źródła znalazłem przez WebSearch i opisuję je na podstawie
+wyników wyszukiwania, nie pełnych tekstów. Linki pochodzą z wyników; w raporcie oznaczyłem, co jest wtórne albo niesprawdzone
+(m.in. MEN „Do czego AI nie służy”: rok i treść; NASK: liczby z omówienia; Kolb i Wood–Bruner–Ross: opracowania; Krajcik: tylko strona wydawcy).
+**Decyzje, które podjąłem:** 19 źródeł (6/4/6/3 w grupach); trzy warianty: A szybka (3 etapy), B „cztery nawyki” (5 etapów, wg ram 4D), C rusztowanie (4 poziomy); rekomendacja B + elementy C, A jako szybki start.
+**Pytania do szefa:** (1) jedna droga czy dwie ścieżki (krótka i pełna)? (2) nazwy etapów wg „4D” Anthropic (CC BY-NC-SA) czy własne? (3) ile „wymuszania” własnej próby? (4) czy Trurl sam rozpoznaje poziom, czy wybiera go osoba?
+**Propozycje (poza zakresem):** przed publikacją sprawdzić ręcznie 3–4 kluczowe źródła (AI Fluency, Bastani, Lee, MEN); rozważyć licencję materiałów 4D, jeśli Trurl będzie komercyjny.
+**Commity:** patrz `git log` gałęzi worktree-podroz-01-research (commit „Research: droga do świadomej pracy z AI”).
