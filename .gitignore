@@ -4,3 +4,4 @@ _archiwum/
 .claude/settings.local.json
 *.log
 .obsidian/workspace*.json
+plugin/.claude-plugin/types/

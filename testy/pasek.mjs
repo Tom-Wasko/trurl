@@ -4,7 +4,7 @@ import { mkdirSync, readFileSync, rmSync, writeFileSync, existsSync } from 'node
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import assert from 'node:assert/strict'
-import { PLIKI, naTekst, pasek, polecenia, projekt, rozpoznaj, odcien } from '../plugin/hooks/stan.mjs'
+import { PLIKI, naTekst, pasek, polecenia, projekt, rozpoznaj } from '../plugin/hooks/stan.mjs'
 
 const FOLDER = join(dirname(fileURLToPath(import.meta.url)), '..', '_robocze', 'pasek')
 const plan = '# Plan projektu\n\n## Cel\nStrona z poradnikami dla młodych.\n\n## Kiedy gotowe\n- [ ] strona główna\n- [ ] dwa poradniki\n'
@@ -36,8 +36,7 @@ assert.deepEqual(rozpoznaj(' Dalej! '), { skill: 'dalej' })
 assert.deepEqual(rozpoznaj('/mapa'), { akcja: 'mapa' })
 assert.equal(rozpoznaj('dalej to popraw'), null)
 assert.equal(rozpoznaj('constructor'), null)
-assert.equal(odcien('custom:trurl:lawenda-jasna'), 'jasny')
-assert.equal(odcien('custom:trurl:lawenda-ciemna'), 'ciemny')
+assert.equal(rozpoznaj('motyw'), null)
 rmSync(FOLDER, { recursive: true, force: true })
 const wBudowie = projekt({ plan, zadania: PRZYPADKI[1][1], stan: JSON.stringify({ etap: 'Budowa', pomoc: 0 }) })
 console.log(naTekst(polecenia(null)))

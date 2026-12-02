@@ -41,4 +41,4 @@ Przeczytaj `trurl/plan.md`, `trurl/zadania.md`, `trurl/stan.json` i ostatnie wpi
 cel, etap, ile zadań zrobionych z ilu, jakie jest następne zadanie. Zapytaj okienkiem, co robimy: „dalej” (następne zadanie),
 „sprawdz” (sprawdzenie kryteriów), zmiana planu. Uczeń wpisuje same słowa, bez ukośnika. Jeśli uczeń chce zmienić plan, zmieniaj plik dopiero po jego decyzji i dopisz ją do `trurl/decyzje.md`.
 
-Słowa `mapa` (mapa projektu w panelu) i `motyw` (kolory Trurla) obsługuje sam plugin; gdy przydadzą się uczniowi, podpowiedz je.
+Słowo `mapa` (mapa projektu w panelu) obsługuje sam plugin; gdy się przyda, podpowiedz je uczniowi.

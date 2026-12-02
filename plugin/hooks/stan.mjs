@@ -103,13 +103,12 @@ export function pasek(p, kolumny = 100) {
 // Druga linia paska: zawsze widoczna lista słów, które teraz się przydają (bez ukośnika).
 export function polecenia(p, kolumny = 100) {
   const lista = !p
-    ? [['trurl', 'zacznij projekt'], ['motyw', 'kolory']]
+    ? [['trurl', 'zacznij projekt']]
     : [
         ['dalej', 'następne zadanie'],
         ['sprawdz', 'sprawdź kryteria'],
         ['trurl', 'gdzie jesteśmy'],
         ['mapa', 'cały plan'],
-        ['motyw', 'kolory'],
       ]
   const zOpisem = [{ tekst: 'Wpisz: ', rola: 'szary' }]
   lista.forEach(([slowo, opis], i) => {
@@ -170,7 +169,6 @@ const SLOWA = {
   sprawdz: { skill: 'sprawdz' },
   'sprawdź': { skill: 'sprawdz' },
   mapa: { akcja: 'mapa' },
-  motyw: { akcja: 'motyw' },
 }
 
 // Cała wiadomość to jedno słowo (z ukośnikiem albo bez).
@@ -193,11 +191,6 @@ export function kontekst(p) {
 }
 
 export const PALETY = {
-  jasny: { tlo: '#faf3e3', wyroznienie: '#e6ddf7', tekst: '#35294f', akcent: '#6a4fa8', szary: '#6f647f' },
   ciemny: { tlo: '#2a2338', wyroznienie: '#493a66', tekst: '#f5edda', akcent: '#c6b3f2', szary: '#b0a4c4' },
 }
 
-// Z nazwy motywu Claude Code (ustawienie "theme") wybiera jasną albo ciemną paletę.
-export function odcien(motyw) {
-  return /light|jasn/i.test(String(motyw || '')) ? 'jasny' : 'ciemny'
-}

@@ -117,16 +117,11 @@ Wpisujesz samo słowo, bez ukośnika.
 | `dalej` | następne zadanie |
 | `sprawdz` | sprawdzenie, czy projekt jest gotowy |
 | `mapa` | mapa projektu: etapy, zadania i „kiedy gotowe” (zamykasz klawiszem Esc; w wąskim oknie wpisz `/mapa`) |
-| `motyw` | lista wyglądów |
 
-Na dole okna widać pasek: etap, postęp zadań i cel. W szerokim oknie mapa otwiera się sama z boku.
+Na dole okna widać pasek: etap, postęp zadań i cel, a pod nim zawsze listę słów, które teraz się przydają. W szerokim oknie mapa otwiera się sama z boku.
 
-## Wygląd: lawenda i krem
-Wpisz `motyw`, wybierz strzałkami **Trurl lawenda ciemna** albo **Trurl lawenda jasna** i naciśnij Enter.
-(To samo robi polecenie `/theme`.) Pasek i mapa zmieniają kolory razem z motywem.
-
-Tło okna ustawia sam Windows, nie Trurl. **Ciemna** pasuje do zwykłego czarnego okna. Przy **jasnej** zmień też tło okna:
-w PowerShell naciśnij Ctrl+, , wejdź w **Wartości domyślne → Wygląd → Schemat kolorów** i wybierz jasny, np. *One Half Light*.
+## Wygląd
+Trurl korzysta z domyślnego, ciemnego wyglądu Claude Code; pasek i mapa mają akcenty w lawendzie i kremie. Nic nie trzeba ustawiać.
 
 ## Droga zapasowa: bez Gita
 1. Otwórz [github.com/Tom-Wasko/trurl](https://github.com/Tom-Wasko/trurl), kliknij zielony przycisk **Code**, potem **Download ZIP**.

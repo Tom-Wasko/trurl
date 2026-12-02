@@ -4,7 +4,7 @@ import { atom, read, update } from 'claude-code'
 import type { EngineInterface, Register } from 'claude-code'
 
 import type { Widok } from '../types'
-import { PALETY, PLIKI, kontekst, mapa, odcien, pasek, polecenia, polecenieSkilla, projekt, rozpoznaj } from './stan.mjs'
+import { PALETY, PLIKI, kontekst, mapa, pasek, polecenia, polecenieSkilla, projekt, rozpoznaj } from './stan.mjs'
 
 const PANEL = 'trurl-mapa'
 const TYTUL = 'Mapa projektu'
@@ -28,19 +28,12 @@ async function czytajProjekt($: EngineInterface) {
   })
 }
 
-async function czytajOdcien($: EngineInterface) {
-  try {
-    return odcien((await $.config.list()).find(w => w.key === 'theme')?.value)
-  } catch {
-    return 'ciemny' as const
-  }
-}
 
 // Odcisk ostatniego widoku: rysujemy od nowa tylko, gdy coś się zmieniło.
 let ostatni = ''
 
 async function odswiez($: EngineInterface) {
-  const nowy: Widok = { projekt: await czytajProjekt($), odcien: await czytajOdcien($) }
+  const nowy: Widok = { projekt: await czytajProjekt($), odcien: 'ciemny' }
   const odcisk = JSON.stringify(nowy)
   if (odcisk !== ostatni) {
     ostatni = odcisk
@@ -94,14 +87,6 @@ export const register: Register = on => {
       if (otwarte.isPlaced) return { drop: 'Mapa projektu jest otwarta.' }
       // Powód odrzucenia nie zachowuje nowych linii, więc mapę tekstem daje polecenie /mapa.
       return { drop: 'Okno jest za wąskie na panel. Poszerz okno albo wpisz /mapa, żeby zobaczyć mapę tutaj.' }
-    }
-
-    if (slowo?.akcja === 'motyw') {
-      // Listę motywów można otworzyć dopiero, gdy ta wiadomość zostanie zamknięta.
-      $.clock.after(100, () => {
-        void $.command.run({ command: 'theme' })
-      })
-      return { drop: 'Otwieram listę motywów. Wybierz strzałkami Trurl lawenda jasna albo ciemna i naciśnij Enter.' }
     }
 
     const dodatki: string[] = []
@@ -164,7 +149,7 @@ export const register: Register = on => {
           </Text>
         ))}
         <Text color={kolory.szary} backgroundColor={kolory.tlo}>
-          Słowa: dalej · sprawdz · motyw
+          Słowa: dalej · sprawdz · trurl
         </Text>
       </Box>
     )

@@ -1,7 +1,7 @@
 # Plugin Trurl (wersja 0.2)
 
 Trurl prowadzi projekt ucznia (strona, gra, quiz w przeglądarce) od pomysłu do gotowego efektu.
-Uczeń wpisuje same słowa, **bez ukośnika**: `trurl`, `dalej`, `sprawdz`, `mapa`, `motyw`.
+Uczeń wpisuje same słowa, **bez ukośnika**: `trurl`, `dalej`, `sprawdz`, `mapa`.
 
 Instalacja dla ucznia: [README w głównym folderze](../README.md). Skrót:
 
@@ -14,17 +14,16 @@ Wymaga Claude Code 2.1.287 lub nowszego (mody) i konta z dostępem do niego. **N
 - `skills/trurl`, `skills/dalej`, `skills/sprawdz`: właściwa praca Trurla.
 - `output-styles/trurl.md`: styl odpowiedzi „Trurl” (włącza się sam, `force-for-plugin`).
 - `hooks/register.tsx`: mod, działa w środku Claude Code:
-  - słowa bez ukośnika (`trurl`, `start`, `dalej`, `sprawdz` uruchamiają skill; `mapa` otwiera panel; `motyw` otwiera `/theme`),
+  - słowa bez ukośnika (`trurl`, `start`, `dalej`, `sprawdz` uruchamiają skill; `mapa` otwiera panel),
   - przy pierwszej wiadomości i przy słowach-poleceniach podaje Claude stan projektu z folderu `trurl/`,
   - pasek na dole: etap, zadania X/Y, cel,
   - panel „Mapa projektu” (też `/mapa`): 5 etapów, zadania, „kiedy gotowe”; sprawdza pliki co 1,5 s.
 - `hooks/stan.mjs`: czytanie plików ucznia, teksty i kolory (czyste funkcje); `stan.d.mts`, `types/index.d.ts`: typy.
-- `themes/`: motywy „Trurl lawenda jasna” i „Trurl lawenda ciemna”.
 
 ## Próba na żywo bez instalacji
 1. Utwórz pusty folder i wejdź do niego.
 2. `claude --plugin-dir <pełna ścieżka>/plugin`
-3. Wpisz `trurl` i odpowiadaj na pytania; potem `mapa`, `motyw`, `dalej`, `sprawdz`.
+3. Wpisz `trurl` i odpowiadaj na pytania; potem `mapa`, `dalej`, `sprawdz`.
 
 Zapas, gdyby słowa nie zadziałały: pełne nazwy `/trurl:trurl`, `/trurl:dalej`, `/trurl:sprawdz`.
 

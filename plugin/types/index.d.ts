@@ -8,7 +8,7 @@ export type Projekt = {
   pomoc: number
 }
 
-export type Widok = { projekt: Projekt | null; odcien: 'jasny' | 'ciemny' }
+export type Widok = { projekt: Projekt | null; odcien: 'ciemny' }
 
 declare module 'claude-code' {
   interface PluginState {

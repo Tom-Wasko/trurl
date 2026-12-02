@@ -2,7 +2,8 @@
   "name": "trurl",
   "version": "0.2.0",
   "description": "Trurl prowadzi Twój projekt od pomysłu do gotowego efektu i przy okazji uczy pracować z AI.",
-  "author": { "name": "Tom-Wasko" },
-  "types": "./types/index.d.ts",
-  "experimental": { "themes": "./themes" }
+  "author": {
+    "name": "Tom-Wasko"
+  },
+  "types": "./types/index.d.ts"
 }

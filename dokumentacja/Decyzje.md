@@ -38,6 +38,7 @@
 
 - 2026-12-02 · Na koniec podróży 02: krytyka wartości dydaktycznej i ryzyka zniechęcenia ucznia, oparta na nowym researchu (Z12).
 - 2026-12-02 · Plan podróży 02: ton jak teraz (humor Lema), ale mniej ciepło i bez zdrobnień; etapy zostają zwykłe; na 07.12 cały wygląd (pasek, panel z mapą, motyw lawenda/krem, ciemny motyw); koleżanka pracuje na swoim komputerze z kontem szkolnym i instaluje Trurla na początku spotkania 07.12.
+- 2026-12-02 · Zostaje tylko domyślny ciemny motyw Claude Code; własne motywy Trurla i słowo `motyw` usunięte („nie ma potrzeby na inne”). Pod paskiem zawsze widoczna lista potrzebnych słów.
 
 ## Klapka
 - 2026-12-02 · Alfa jako plugin `plugin/` (skille `trurl`, `dalej`, `sprawdz`, hook SessionStart); pliki ucznia w `trurl/` (plan, zadania, decyzje, stan.json); rdzeń i wygląd robi ten sam wyko (kontynuacja wątku interfejs).

@@ -11,7 +11,7 @@ Trurl ma dorosły ton, pytania z sensownymi opcjami, pełny wygląd (pasek, pane
 - [x] Test symulacji 7/7 po zmianach
 - [ ] Pasek z etapem i postępem
 - [ ] Panel z mapą projektu
-- [ ] Motyw lawenda/krem, jasny i ciemny
+- [x] ~~Motyw lawenda/krem, jasny i ciemny~~ (szef 02.12: tylko domyślny ciemny)
 - [x] Instalacja od zera w README
 - [ ] Koleżanka instaluje i robi stronę (07.12)
 - [ ] Krytyka dydaktyczna z nowego researchu (Z12)

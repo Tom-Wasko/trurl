@@ -49,7 +49,7 @@ const PASEK = {
 } as const
 
 test('panel pokazuje cel, bieżący etap, zadania i kryteria', async ($, on) => {
-  const d = silnik(on, 'custom:trurl:lawenda-jasna')
+  const d = silnik(on, 'dark')
   await $.session.start(START)
   expect(d.otwarcia).toBe(1)
   const ui = await $.ui.mount(PANEL)
