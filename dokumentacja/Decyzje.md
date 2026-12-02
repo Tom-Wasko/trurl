@@ -30,6 +30,8 @@
 - 2026-12-02 · „Sposób szefa” przenoszony do ucznia: plan z kryteriami sukcesu, pytania z opcjami (uczeń decyduje „co i po co”), lista zadań i zapisane decyzje, dowód zamiast „działa”. Uczeń ma się nauczyć używać AI na przyszłość, także bez Trurla.
 - 2026-12-02 · Alfa: projekty w przeglądarce (strona, gra, quiz); skupiamy się na stronie dla koleżanki (Z4).
 - 2026-12-02 · Mapa pokazuje etapy projektu ucznia, nie lekcje; nawyki pracy z AI są wplecione.
+- 2026-12-02 · Alfa: stronę robi koleżanka przy klawiaturze, szef obok; zakres strony wybiera ona w rozmowie z Trurlem; strona zostaje na komputerze, publikacja po alfie.
+- 2026-12-02 · Alfa musi mieć: rozmowę startową z planem, pracę nad zadaniami (dziś), wygląd Trurla i łatwą instalację (jutro).
 
 ## Klapka
 <!-- RRRR-MM-DD · decyzja „jak” jednym zdaniem. Szef może poprosić o zmianę. -->
