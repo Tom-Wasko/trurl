@@ -45,3 +45,4 @@
 - 2026-12-02 · Research robi jeden wyko (Sonnet) w tle, do jednego pliku `wiedza/research-droga.md`; Klapek z raportu robi stronę.
 - 2026-12-02 · Forma (na prośbę szefa): Trurl to „przebudowa terminala” w Claude Code: plugin z modem (panel z mapą drogi, pasek, motyw w lawendzie i kremie), styl odpowiedzi i polecenia. Własna aplikacja odpada na teraz, bo logowanie kontem claude.ai w cudzej aplikacji wymaga zgody Anthropic (`wiedza/interfejs.md`), a plugin działa na szkolnej subskrypcji i jest oficjalnie wspierany.
 - 2026-12-02 · Podróż 02: Z11 (teksty skilli i stylu) robi Klapek sam; wygląd i instalacja (Z10 z Z8) nowy wyko równolegle, pliki rozłączne. Z8 wchodzi do 02, bo instalacja od zera u koleżanki jest warunkiem alfy.
+- 2026-12-02 · Wygląd jako mod w procesie Claude Code (pasek, mapa, słowa), bez hooków w Node, bo natywna instalacja nie daje Node; wymaga Claude Code 2.1.287+. Motywu nie da się ustawić z modu: słowo `motyw` otwiera `/theme`.

@@ -40,3 +40,5 @@ i zwiększ `pomoc` w `stan.json` o 1. Nie zbieraj żadnych danych osobowych.
 Przeczytaj `trurl/plan.md`, `trurl/zadania.md`, `trurl/stan.json` i ostatnie wpisy `trurl/decyzje.md`. Powiedz krótko (kilka zdań):
 cel, etap, ile zadań zrobionych z ilu, jakie jest następne zadanie. Zapytaj okienkiem, co robimy: „dalej” (następne zadanie),
 „sprawdz” (sprawdzenie kryteriów), zmiana planu. Uczeń wpisuje same słowa, bez ukośnika. Jeśli uczeń chce zmienić plan, zmieniaj plik dopiero po jego decyzji i dopisz ją do `trurl/decyzje.md`.
+
+Słowa `mapa` (mapa projektu w panelu) i `motyw` (kolory Trurla) obsługuje sam plugin; gdy przydadzą się uczniowi, podpowiedz je.

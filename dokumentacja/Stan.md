@@ -1,6 +1,6 @@
 # Stan
 <!-- Jedyne „teraz” projektu. Pisze Archi; Pomocnik tylko w sekcji „Od Pomocnika”. -->
-Klapek żył: 2026-12-02 20:50
+Klapek żył: 2026-12-02 21:10
 Tryb: komp
 
 ## Podróż
@@ -10,9 +10,11 @@ Tryb: komp
 | Wątek | Sesja | Gałąź | Stan |
 |---|---|---|---|
 | 02/ton (Z11) | Klapek | main | scalony (test 7/7) |
-| 02/wyglad (Z10, Z8) | wyko-trurl-02-wyglad (eff2d8c2) | worktree-podroz-02-wyglad | w toku |
+| 02/wyglad (Z10, Z8) | — | main | scalony 02.12, próba szefa na żywo |
 
 ## Czeka na szefa
+- Czy szkolne konto Claude koleżanki obejmuje Claude Code? Dokumentacja wymienia Pro, Max, Team, Enterprise; o kontach szkolnych nic. Najlepiej, żeby przed 07.12 sprawdziła logowanie w Claude Code.
+- Próba wyglądu na żywo (przepis: `podroze/02-alfa/watek-wyglad.md`, Raport).
 - Dziennik: serwer artefaktów odpowiada „not found” (02.12 20:25), zapisy postępu nie idą.
 <!-- Pytania z opcjami (rekomendacja pierwsza). Dziennik pokazuje je w „Czeka na Ciebie”. Format:
 - P1: Treść pytania?

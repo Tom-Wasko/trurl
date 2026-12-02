@@ -12,7 +12,7 @@ Trurl ma dorosły ton, pytania z sensownymi opcjami, pełny wygląd (pasek, pane
 - [ ] Pasek z etapem i postępem
 - [ ] Panel z mapą projektu
 - [ ] Motyw lawenda/krem, jasny i ciemny
-- [ ] Instalacja od zera w README
+- [x] Instalacja od zera w README
 - [ ] Koleżanka instaluje i robi stronę (07.12)
 - [ ] Krytyka dydaktyczna z nowego researchu (Z12)
 
@@ -20,7 +20,7 @@ Trurl ma dorosły ton, pytania z sensownymi opcjami, pełny wygląd (pasek, pane
 | Wątek | Kto | Plik | Stan |
 |---|---|---|---|
 | ton (Z11) | Klapek | (bez pliku) | scalony 02.12 (test 7/7) |
-| wyglad (Z10, Z8) | wyko | `watek-wyglad.md` | w toku |
+| wyglad (Z10, Z8) | wyko | `watek-wyglad.md` | scalony 02.12; pasek, mapa i motyw czekają na próbę szefa |
 | proba (Z4) | szef + koleżanka, Klapek notuje | (bez pliku) | 07.12 |
 | krytyka (Z12) | Klapek | `wiedza/krytyka-alfy.md` | po 07.12 |
 
