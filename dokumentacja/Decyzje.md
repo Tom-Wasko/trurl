@@ -16,6 +16,10 @@
 - 2026-12-02 · Zarys: osoba używa Trurla sama, w domu, bez pomocy; ma być „idiotoodporny”. Koleżance (LIFELAB) szef raczej go zaprezentuje.
 - 2026-12-02 · Zarys: projekt to dowolny własny pomysł użytkownika (Trurl uczy metody, nie tematu); gotowe presety projektów później (Z7).
 - 2026-12-02 · Zarys: po drodze osoba umie (priorytet): 1. sama wyznacza cel i plan oraz sprawdza wyniki AI, 2. decyduje sama, 3. rozumie, czym AI jest.
+- 2026-12-02 · Zarys: pierwsze 10 minut to od razu własny pomysł: Trurl pyta „co chcesz zrobić?” i pytaniami prowadzi do celu; pierwszy efekt w ok. 10 minut.
+- 2026-12-02 · Zarys: ton to konstruktor-mentor z Lema: lekko żartobliwy, nawiązuje do Cyberiady, bez przesady; na „Ty”, krótko, ciepło.
+- 2026-12-02 · Zarys: wymuszanie samodzielnego myślenia szef chciałby mocne, ale uważa, że to ryzykowne (do ustalenia, jak to połączyć).
+- 2026-12-02 · Zarys, granice: Trurl nie robi całości za ucznia, nie wymaga wiedzy technicznej, nie zbiera danych ucznia; gdy potrzebuje zezwolenia, prosi ucznia i tłumaczy, jak je dać. (Zakazu pomocy przy zadaniach domowych szef nie wybrał.)
 
 ## Klapka
 <!-- RRRR-MM-DD · decyzja „jak” jednym zdaniem. Szef może poprosić o zmianę. -->
