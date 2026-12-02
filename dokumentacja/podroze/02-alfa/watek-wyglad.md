@@ -64,10 +64,74 @@
 
 ## Raport
 <!-- Pisze wyko na końcu. -->
-**Stan:** gotowe | częściowo | zablokowane
+**Stan:** gotowe w tym, co da się sprawdzić bez interaktywnej sesji i bez sieci. Przed 07.12 potrzebne: scalenie i push do `main`
+(bez tego `Tom-Wasko/trurl` nie jest jeszcze marketplace), próba na żywo (niżej) i najlepiej instalacja z README na czystym Windows.
+
 **Zmienione pliki:**
-**Dowód:** `<komenda>` → `<ostatnie linie wyniku>`
+- Nowe: `plugin/hooks/register.tsx` (mod: słowa, stan dla Claude, pasek, panel), `plugin/hooks/stan.mjs`, `stan.d.mts`,
+  `plugin/types/index.d.ts`, `plugin/themes/lawenda-jasna.json`, `lawenda-ciemna.json`, `plugin/testy/mod.test.tsx`,
+  `testy/pasek.mjs`, `.claude-plugin/marketplace.json`.
+- Zmienione: `plugin/hooks/hooks.json`, `plugin/.claude-plugin/plugin.json` (0.2.0), `README.md`, `plugin/README.md`.
+- Usunięte: `plugin/hooks/start.js`, `polecenie.js` (zastąpione modem).
+
+**Dowód:**
+- `node testy/pasek.mjs` →
+  `Trurl ●●○○○ Plan (2/5) · zadania 0/3 · Strona z poradnikami dla młodych`
+  `Trurl ●●●○○ Budowa (3/5) · zadania 2/3 · …` / `Trurl ●●●●● Gotowe (5/5) · zadania 3/3 · …` / `OK: pasek w trzech etapach i słowa`
+- `claude plugin test plugin` → `7 pass, 0 fail`
+- `claude plugin validate plugin` → `✔ Validation passed`; `claude plugin validate .` (marketplace) → `✔ Validation passed`
+- `python -X utf8 testy/symulacja.py` → `7/7 sprawdzeń`, `kod 0` (przebieg przed ostatnią poprawką, która zmienia tylko
+  komunikat mapy w wąskim oknie; po niej powtórzone testy moda, pasek i walidacja).
+- Instalacja w osobnym `CLAUDE_CONFIG_DIR` w worktree (ustawienia szefa nietknięte), marketplace ze ścieżki lokalnej:
+  `claude plugin marketplace add <worktree>` → `Successfully added marketplace: trurl`;
+  `claude plugin install trurl@trurl` → `Successfully installed plugin: trurl@trurl`;
+  `claude plugin details` → `trurl 0.2.0`, skille `dalej, sprawdz, trurl`;
+  `claude -p "/mapa"` → `Mapa projektu / Nie ma tu jeszcze projektu. / Wpisz słowo trurl, żeby zacząć.`;
+  `claude -p "mapa"` w folderze z plikami `trurl/` → mod przechwycił słowo i odczytał pliki (bez logowania i bez modelu).
+
+**Niesprawdzone (nie da się bez interaktywnej sesji / sieci):** rysowanie paska i panelu na ekranie; czy `motyw` otwiera listę `/theme`;
+czy kolory paska i mapy przechodzą na jasne po wybraniu motywu pluginu (kod zgaduje z nazwy motywu, domyślnie ciemne);
+instalacja z GitHuba; kroki README z instalacją Claude Code, Git (`winget`), logowaniem i zmianą tła okna; macOS.
+Nazwy ekranów logowania i zaufania do folderu w README są opisowe (dokumentacja nie podaje wszystkich).
+
 **Decyzje, które podjąłem:**
+- **Node niepotrzebny:** oba hooki w Node przeniesione do modu, który działa w procesie Claude Code. Natywna instalacja nie daje Node.
+  Koszt: wymagane Claude Code 2.1.287+ (README każe sprawdzić wersję i ewentualnie `claude update`).
+- **Pasek** rysuje mod (`StatusLine`), bez wpisów do jakichkolwiek ustawień.
+- **Motyw:** dwa motywy w pluginie. Mod nie może sam ich ustawić (próba: `config.set` przyjmuje tylko motywy wbudowane),
+  więc słowo `motyw` otwiera `/theme`, a uczeń wybiera. Słów `jasny`/`ciemny` nie dodałem (mogłyby łapać odpowiedzi ucznia).
+  Tła terminala Claude Code nie zmienia: README mówi, jak ustawić jasne w Windows.
+- **Panel** otwiera się sam, gdy jest projekt (bez prośby mieści się dopiero w szerokim oknie) i słowem `mapa`; w wąskim `/mapa` daje mapę tekstem.
+- **Git:** dodanie marketplace z GitHuba wymaga Git, którego instalacja Claude Code nie zapewnia. README ma krok z Git i drogę zapasową przez ZIP.
+
+**Do dopisania przez Klapka w `skills/trurl/SKILL.md`** (opcjonalnie, jedno zdanie): „Słowa `mapa` (mapa projektu) i `motyw` (kolory)
+obsługuje sam plugin; gdy przydadzą się uczniowi, podpowiedz je.” Pasek i mapa czytają `plan.md`, `zadania.md`, `stan.json`
+w obecnym formacie i obecne nazwy etapów: przy zmianie formatu trzeba zmienić też `hooks/stan.mjs`.
+
+**Przepis próby dla szefa** (po scaleniu; `<repo>` = folder z repo):
+1. Nowy pusty folder, szerokie okno (cały ekran): `claude --plugin-dir <repo>/plugin`.
+2. Na dole powinna być linia `Trurl · żeby zacząć, wpisz: trurl`.
+3. Wpisz `trurl`, przejdź pytania do zapisania planu: pasek pokazuje etap i zadania, po prawej otwiera się mapa.
+4. Wpisz `mapa` (otwiera panel; zamknięcie Esc). Zwęź okno i wpisz `mapa`, potem `/mapa`: mapa tekstem.
+5. Wpisz `motyw`, wybierz **Trurl lawenda ciemna**: sprawdź kolory napisów, paska i mapy.
+6. Ustaw jasne tło okna (README, „Wygląd”), wpisz `motyw`, wybierz **Trurl lawenda jasna**: pasek i mapa powinny być kremowe.
+7. Wpisz `dalej`, odhacz zadanie: pasek i mapa zmieniają się w kilka sekund.
+8. Przywróć swój motyw przez `/theme` i swoje tło okna (wybór motywu zapisuje się w Twoich ustawieniach).
+
 **Pytania do szefa:**
-**Propozycje (poza zakresem):**
-**Commity:**
+- Czy szkolne konto Claude koleżanki na pewno ma Claude Code? Dokumentacja wymienia Pro, Max, Team, Enterprise i Console,
+  plan darmowy nie wystarcza, o kontach edukacyjnych nie pisze. Warto, żeby przed 07.12 sprawdziła logowanie.
+
+**Propozycje (poza zakresem):** próba instalacji na czystym Windows przed 07.12; plik LICENSE i ikona pluginu (walidator zgłasza
+brak tylko pod kątem katalogu pluginów); sprawdzenie wyglądu w aplikacji desktopowej.
+
+**Sprzątanie i błędy narzędzi:** usunięcie `_robocze/wyglad/` zostało odrzucone przez uprawnienia, folder został (poza gitem;
+osobna konfiguracja do próby instalacji i logi), zniknie razem z worktree. Zapis postępu do dziennika po commitach zwracał `not found`.
+
+**Źródła:** https://code.claude.com/docs/en/setup , /quickstart , /troubleshoot-install , /authentication , /plugin-marketplaces ,
+/discover-plugins , /plugins-reference , /plugins/components , /plugins/mods/overview , /terminal-config ;
+https://git-scm.com/install/windows ;
+https://docs.github.com/en/repositories/working-with-files/using-files/downloading-source-code-archives
+
+**Commity** (gałąź `worktree-podroz-02-wyglad`): `c88d87a` Z10 mod, motywy, marketplace; `77353d4` Z8 README;
+`b1e4b44` Z10 mapa w wąskim oknie; oraz commit z tym raportem.
