@@ -100,6 +100,31 @@ export function pasek(p, kolumny = 100) {
   return kawalki
 }
 
+// Druga linia paska: zawsze widoczna lista słów, które teraz się przydają (bez ukośnika).
+export function polecenia(p, kolumny = 100) {
+  const lista = !p
+    ? [['trurl', 'zacznij projekt'], ['motyw', 'kolory']]
+    : [
+        ['dalej', 'następne zadanie'],
+        ['sprawdz', 'sprawdź kryteria'],
+        ['trurl', 'gdzie jesteśmy'],
+        ['mapa', 'cały plan'],
+        ['motyw', 'kolory'],
+      ]
+  const zOpisem = [{ tekst: 'Wpisz: ', rola: 'szary' }]
+  lista.forEach(([slowo, opis], i) => {
+    if (i) zOpisem.push({ tekst: ' · ', rola: 'szary' })
+    zOpisem.push({ tekst: slowo, rola: 'akcent' }, { tekst: ` ${opis}`, rola: 'szary' })
+  })
+  if (naTekst(zOpisem).length <= kolumny - 2) return zOpisem
+  const krotko = [{ tekst: 'Wpisz: ', rola: 'szary' }]
+  lista.forEach(([slowo], i) => {
+    if (i) krotko.push({ tekst: ' · ', rola: 'szary' })
+    krotko.push({ tekst: slowo, rola: 'akcent' })
+  })
+  return krotko
+}
+
 export const naTekst = kawalki => kawalki.map(k => k.tekst).join('')
 
 // Linie panelu "Mapa projektu".

@@ -4,7 +4,7 @@ import { mkdirSync, readFileSync, rmSync, writeFileSync, existsSync } from 'node
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import assert from 'node:assert/strict'
-import { PLIKI, naTekst, pasek, projekt, rozpoznaj, odcien } from '../plugin/hooks/stan.mjs'
+import { PLIKI, naTekst, pasek, polecenia, projekt, rozpoznaj, odcien } from '../plugin/hooks/stan.mjs'
 
 const FOLDER = join(dirname(fileURLToPath(import.meta.url)), '..', '_robocze', 'pasek')
 const plan = '# Plan projektu\n\n## Cel\nStrona z poradnikami dla młodych.\n\n## Kiedy gotowe\n- [ ] strona główna\n- [ ] dwa poradniki\n'
@@ -39,4 +39,11 @@ assert.equal(rozpoznaj('constructor'), null)
 assert.equal(odcien('custom:trurl:lawenda-jasna'), 'jasny')
 assert.equal(odcien('custom:trurl:lawenda-ciemna'), 'ciemny')
 rmSync(FOLDER, { recursive: true, force: true })
-console.log('OK: pasek w trzech etapach i słowa')
+const wBudowie = projekt({ plan, zadania: PRZYPADKI[1][1], stan: JSON.stringify({ etap: 'Budowa', pomoc: 0 }) })
+console.log(naTekst(polecenia(null)))
+assert.match(naTekst(polecenia(null)), /trurl zacznij projekt/)
+console.log(naTekst(polecenia(wBudowie, 120)))
+assert.match(naTekst(polecenia(wBudowie, 120)), /dalej następne zadanie.*sprawdz.*mapa/)
+console.log(naTekst(polecenia(wBudowie, 50)))
+assert.ok(naTekst(polecenia(wBudowie, 50)).length <= 50, 'lista poleceń za długa')
+console.log('OK: pasek w trzech etapach, lista poleceń i słowa')

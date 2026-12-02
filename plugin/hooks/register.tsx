@@ -4,7 +4,7 @@ import { atom, read, update } from 'claude-code'
 import type { EngineInterface, Register } from 'claude-code'
 
 import type { Widok } from '../types'
-import { PALETY, PLIKI, kontekst, mapa, odcien, pasek, polecenieSkilla, projekt, rozpoznaj } from './stan.mjs'
+import { PALETY, PLIKI, kontekst, mapa, odcien, pasek, polecenia, polecenieSkilla, projekt, rozpoznaj } from './stan.mjs'
 
 const PANEL = 'trurl-mapa'
 const TYTUL = 'Mapa projektu'
@@ -131,6 +131,16 @@ export const register: Register = on => {
                 {k.tekst}
               </Text>
             ))}{' '}
+          </Text>
+        </Box>
+        <Box>
+          <Text>
+            {' '}
+            {polecenia(w.projekt, e.props.columns - 4).map(k => (
+              <Text bold={k.rola === 'akcent'} color={kolory[k.rola as 'akcent' | 'tekst' | 'szary']}>
+                {k.tekst}
+              </Text>
+            ))}
           </Text>
         </Box>
       </Box>
