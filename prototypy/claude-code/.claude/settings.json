@@ -1,0 +1,8 @@
+{
+  "outputStyle": "Trurl",
+  "statusLine": {
+    "type": "command",
+    "command": "node .claude/pasek.js"
+  },
+  "spinnerVerbs": { "mode": "replace", "verbs": ["Myślę razem z Tobą", "Układam odpowiedź", "Zaraz sprawdzimy"] }
+}

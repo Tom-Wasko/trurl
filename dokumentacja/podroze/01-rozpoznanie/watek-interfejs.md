@@ -51,10 +51,18 @@
 
 ## Raport
 <!-- Pisze wyko na końcu. -->
-**Stan:** gotowe | częściowo | zablokowane
-**Zmienione pliki:**
-**Dowód:** `<komenda>` → `<ostatnie linie wyniku>`
-**Decyzje, które podjąłem:**
-**Pytania do szefa:**
-**Propozycje (poza zakresem):**
-**Commity:**
+**Stan:** gotowe (z zastrzeżeniem: styl, polecenia i mod z prototypu Claude Code niesprawdzone w żywej sesji)
+**Zmienione pliki:** `dokumentacja/wiedza/interfejs.md`, `prototypy/claude-code/**` (README, `.claude/` ze stylem, paskiem, 2 poleceniami, `mod-trurl/`),
+`prototypy/aplikacja/**` (README, `serwer.js`, `publiczne/index.html`), ten plik. Zrzut: `_robocze/interfejs/aplikacja.png` (poza gitem).
+**Dowód:**
+- `echo '{"workspace":{"project_dir":"."}}' | node .claude/pasek.js` → `Trurl ● ● ○ ○ ○ Etap 2/5: Cel i podział pracy` (kolory ANSI lawenda/krem)
+- `node prototypy/aplikacja/serwer.js` + żądania: `/api/stan` → `{"etap":1,"etapy":[...]}`, `/api/czat` → `{"odpowiedz":"Cześć! Jestem Trurl. Zacznijmy od celu...","etap":1,...}`; strona wyrenderowana w Edge headless (zrzut).
+- `grep -c "https://" dokumentacja/wiedza/interfejs.md` → `26`
+**Decyzje, które podjąłem:** pasek stanu w Node (działa wszędzie tam, gdzie jest Node; dla ucznia bez Node trzeba będzie inny skrypt); mod bez własnych kolorów
+(nazwy kolorów motywu niepotwierdzone); aplikacja bez zależności, z trybem SDK tylko w kodzie; dokumentację czytałem 5 agentami `web-fetch`.
+**Najważniejsze ustalenie:** aplikacja na Agent SDK nie może logować uczniów kontem claude.ai bez zgody Anthropic (overview i legal-and-compliance), więc B wymaga klucza API.
+Własny motyw leży w `~/.claude/themes/`, mody nie ładują się z folderu projektu, a w Desktop i VS Code nie znaleziono paska stanu.
+**Pytania do szefa:** 5 pytań na końcu `interfejs.md` (kto płaci / subskrypcja czy API, ile wyglądu, czy wolno instalować dodatki, okno czy terminal, zgoda Anthropic).
+**Propozycje (poza zakresem):** zapytać Anthropic o zgodę na logowanie kontem; przetestować mod i styl w żywej sesji (szef przy komputerze, `claude --plugin-dir`);
+sprawdzić, czy pasek stanu działa w Desktop; skrypt paska bez Node (PowerShell/bash) dla początkujących.
+**Commity:** patrz `git log` na gałęzi `worktree-podroz-01-interfejs`.
