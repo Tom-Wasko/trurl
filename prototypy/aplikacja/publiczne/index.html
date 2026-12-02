@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trurl</title>
+<style>
+  :root { --krem:#fbf7ee; --krem2:#f3ecdc; --law:#b9a7e6; --law-ciemna:#7f68c4; --tekst:#3b3552; --szary:#a9a3b8; }
+  @media (prefers-color-scheme: dark) { :root { --krem:#1f1c2b; --krem2:#2a2639; --law:#9b87d6; --law-ciemna:#c9bcf2; --tekst:#ece8f6; --szary:#6d6782; } }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; background:var(--krem); color:var(--tekst); display:flex; flex-direction:column; height:100vh; }
+  header { padding:14px 20px; border-bottom:1px solid var(--krem2); }
+  h1 { margin:0 0 10px; font-size:18px; color:var(--law-ciemna); font-weight:600; }
+  .etapy { display:flex; gap:8px; flex-wrap:wrap; }
+  .etap { padding:6px 12px; border-radius:999px; font-size:13px; background:var(--krem2); color:var(--szary); }
+  .etap.zrobiony { background:var(--law); color:#fff; }
+  .etap.teraz { background:var(--law-ciemna); color:#fff; font-weight:600; }
+  main { flex:1; overflow:auto; padding:20px; max-width:720px; width:100%; margin:0 auto; }
+  .b { padding:12px 16px; border-radius:16px; margin:0 0 12px; max-width:85%; white-space:pre-wrap; line-height:1.45; }
+  .trurl { background:var(--krem2); }
+  .ja { background:var(--law); color:#fff; margin-left:auto; }
+  form { display:flex; gap:8px; padding:14px 20px; max-width:720px; width:100%; margin:0 auto; }
+  input { flex:1; padding:12px 16px; border-radius:999px; border:1px solid var(--law); background:var(--krem); color:var(--tekst); font-size:16px; }
+  button { padding:12px 20px; border:0; border-radius:999px; background:var(--law-ciemna); color:#fff; font-size:16px; cursor:pointer; }
+</style>
+</head>
+<body>
+<header><h1>Trurl</h1><div class="etapy" id="etapy"></div></header>
+<main id="czat"></main>
+<form id="f"><input id="t" placeholder="Napisz wiadomość…" autocomplete="off"><button>Wyślij</button></form>
+<script>
+const czat = document.getElementById('czat'), etapyEl = document.getElementById('etapy');
+function dodaj(tekst, kto) { const d = document.createElement('div'); d.className = 'b ' + kto; d.textContent = tekst; czat.appendChild(d); czat.scrollTop = czat.scrollHeight; }
+function rysujEtapy(etap, etapy) {
+  etapyEl.innerHTML = '';
+  etapy.forEach((n, i) => { const s = document.createElement('span'); s.className = 'etap' + (i + 1 < etap ? ' zrobiony' : i + 1 === etap ? ' teraz' : ''); s.textContent = (i + 1) + '. ' + n; etapyEl.appendChild(s); });
+}
+fetch('/api/stan').then(r => r.json()).then(s => rysujEtapy(s.etap, s.etapy));
+dodaj('Cześć! Jestem Trurl. Napisz, jaki projekt chcesz zrobić, a poprowadzę Cię krok po kroku.', 'trurl');
+document.getElementById('f').onsubmit = async e => {
+  e.preventDefault();
+  const t = document.getElementById('t'); const tekst = t.value.trim(); if (!tekst) return;
+  t.value = ''; dodaj(tekst, 'ja');
+  try {
+    const r = await (await fetch('/api/czat', { method:'POST', body: JSON.stringify({ tekst }) })).json();
+    dodaj(r.odpowiedz || ('Błąd: ' + r.blad), 'trurl'); if (r.etapy) rysujEtapy(r.etap, r.etapy);
+  } catch (x) { dodaj('Nie udało się połączyć.', 'trurl'); }
+};
+</script>
+</body>
+</html>
