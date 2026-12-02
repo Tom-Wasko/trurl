@@ -34,7 +34,7 @@
 - 2026-12-02 · Alfa musi mieć: rozmowę startową z planem, pracę nad zadaniami (dziś), wygląd Trurla i łatwą instalację (jutro).
 - 2026-12-02 · Etapy mapy projektu: Pomysł → Plan → Budowa → Sprawdzenie → Gotowe (proste nazwy, bez klimatu). Próba rdzenia na żywo dziś, gdy wyko skończy.
 - 2026-12-02 · Cała dzisiejsza praca (plan pierwszej wersji i prototyp rdzenia) wchodzi do podróży 01, którą zamykamy; podróż 02 to wersja alfa.
-- 2026-12-02 · Uwaga z próby: pytania Trurla mają mieć więcej sensownych opcji, nie tylko „jak mówi model albo napisz sam” (Z11).
+- 2026-12-02 · Uwaga z próby: pytania Trurla mają mieć więcej sensownych opcji, nie tylko „jak mówi model albo napisz sam”; Trurl traktuje ucznia trochę zbyt dziecinnie (Z11).
 
 ## Klapka
 - 2026-12-02 · Alfa jako plugin `plugin/` (skille `trurl`, `dalej`, `sprawdz`, hook SessionStart); pliki ucznia w `trurl/` (plan, zadania, decyzje, stan.json); rdzeń i wygląd robi ten sam wyko (kontynuacja wątku interfejs).

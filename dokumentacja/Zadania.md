@@ -8,7 +8,7 @@ Następny numer: Z12
 
 ## Następnie
 - Z10 · Alfa, wygląd i instalacja: motyw w lawendzie i kremie, pasek z etapem, panel z mapą projektu, instalacja w kilku krokach (marketplace w repo + krótka instrukcja). (02/wyglad)
-- Z11 · Poprawki z próby szefa 02.12: pytania Trurla mają 3–4 sensowne, różne opcje (nie tylko „rekomendacja albo napisz sam”).
+- Z11 · Poprawki z próby szefa 02.12: pytania Trurla mają 3–4 sensowne, różne opcje (nie tylko „rekomendacja albo napisz sam”); ton mniej dziecinny, jak do dorosłego partnera.
 - Z4 · Próba alfy: koleżanka robi z Trurlem swoją stronę, szef obok (07.12); uwagi jednym zadaniem poprawek. Opis jej projektu: `C:/Users/PC/cyberiada/opis.txt` (nie kopiować do repo).
 
 ## Zaplanowane
