@@ -1,4 +1,4 @@
-# Wątek: rdzen (podróż 02)
+# Wątek: rdzen (podróż 01)
 <!-- Brief pisze Klapek. Wyko czyta tylko ten plik: wszystko, co ustalone, musi być tutaj. -->
 
 ## Brief
