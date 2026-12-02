@@ -26,6 +26,10 @@
 - 2026-12-02 · Forma: aplikacja Claude Desktop onieśmiela, więc na start terminal. Docelowo własna aplikacja z dostępem do Claude Code (albo tylko wysyłająca mu polecenia) albo całkowity redesign terminala, jeśli możliwy; wybór szef zostawił Klapkowi. Próba prototypu na żywo później; Anthropic na razie nie pytamy o zgodę na logowanie.
 - 2026-12-02 · Główny cel (korekta): Trurl to przede wszystkim narzędzie dla ucznia do robienia jego projektu, które przy okazji uczy pracy z AI „trochę na sposób szefa”; warianty drogi z researchu są zbyt dydaktyczne.
 - 2026-12-02 · Termin: wersja alfa do 2026-12-07. Teraz dokładny plan i prototyp.
+- 2026-12-02 · Trurl prowadzi cały projekt ucznia (pomysł → plan → AI wykonuje kawałki → uczeń sprawdza i decyduje → gotowe); nauka przy okazji.
+- 2026-12-02 · „Sposób szefa” przenoszony do ucznia: plan z kryteriami sukcesu, pytania z opcjami (uczeń decyduje „co i po co”), lista zadań i zapisane decyzje, dowód zamiast „działa”. Uczeń ma się nauczyć używać AI na przyszłość, także bez Trurla.
+- 2026-12-02 · Alfa: projekty w przeglądarce (strona, gra, quiz); skupiamy się na stronie dla koleżanki (Z4).
+- 2026-12-02 · Mapa pokazuje etapy projektu ucznia, nie lekcje; nawyki pracy z AI są wplecione.
 
 ## Klapka
 <!-- RRRR-MM-DD · decyzja „jak” jednym zdaniem. Szef może poprosić o zmianę. -->
