@@ -116,7 +116,7 @@ Wpisujesz samo słowo, bez ukośnika.
 | `trurl` | start projektu albo „gdzie jesteśmy” |
 | `dalej` | następne zadanie |
 | `sprawdz` | sprawdzenie, czy projekt jest gotowy |
-| `mapa` | mapa projektu: etapy, zadania i „kiedy gotowe” (zamykasz klawiszem Esc) |
+| `mapa` | mapa projektu: etapy, zadania i „kiedy gotowe” (zamykasz klawiszem Esc; w wąskim oknie wpisz `/mapa`) |
 | `motyw` | lista wyglądów |
 
 Na dole okna widać pasek: etap, postęp zadań i cel. W szerokim oknie mapa otwiera się sama z boku.

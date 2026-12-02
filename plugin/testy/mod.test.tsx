@@ -8,7 +8,7 @@ const PLIKI: Record<string, string> = {
 }
 
 // Haki testu zastępują silnik: pliki z pamięci, ustawienie motywu, panel.
-function silnik(on: any, motyw: string, pliki = PLIKI) {
+function silnik(on: any, motyw: string, pliki = PLIKI, szerokie = true) {
   const dziennik = { otwarcia: 0, kontekst: [] as readonly string[] }
   on('fs.read', (_: unknown, e: any) => {
     const klucz = Object.keys(pliki).find(k => String(e.path).replace(/\\/g, '/').endsWith(k))
@@ -19,7 +19,7 @@ function silnik(on: any, motyw: string, pliki = PLIKI) {
   on('command.register', () => ({ value: { command: 'mapa' } }))
   on('ui.open', () => {
     dziennik.otwarcia++
-    return { value: { isPlaced: true } }
+    return { value: { isPlaced: szerokie } }
   })
   on('session.start', (_: unknown, e: any) => ({ cwd: e.cwd }))
   on('prompt.submit', (_: unknown, e: any) => {
@@ -98,4 +98,13 @@ test('słowo mapa otwiera panel i nie idzie do modelu', async ($, on) => {
   const wynik = await $.prompt.submit({ text: 'mapa' })
   expect(d.otwarcia).toBe(1)
   expect(JSON.stringify(wynik)).toContain('Mapa projektu jest otwarta')
+})
+
+test('w wąskim oknie /mapa pokazuje mapę tekstem', async ($, on) => {
+  silnik(on, 'dark', PLIKI, false)
+  await $.session.start({ ...START, isInteractive: false })
+  const wynik = await $.command.run({ command: 'mapa', args: '' })
+  expect(wynik.text).toContain('▶ Budowa')
+  const slowo = await $.prompt.submit({ text: 'mapa' })
+  expect(JSON.stringify(slowo)).toContain('wpisz /mapa')
 })

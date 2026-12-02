@@ -75,12 +75,12 @@ export const register: Register = on => {
   })
 
   on('command.run', { command: 'mapa' }, async $ => {
-    await odswiez($)
+    const w = await odswiez($)
     const otwarte = await $.ui.open({ id: PANEL, title: TYTUL })
     return {
       text: otwarte.isPlaced
         ? 'Mapa projektu jest otwarta. Zamkniesz ją klawiszem Esc.'
-        : 'Poszerz okno, żeby zobaczyć panel z mapą.',
+        : ['Mapa projektu', ...mapa(w.projekt).map(l => l.tekst), '', 'Poszerz okno, żeby mieć mapę z boku.'].join('\n'),
     }
   })
 
@@ -89,11 +89,11 @@ export const register: Register = on => {
     const slowo = rozpoznaj(e.text)
 
     if (slowo?.akcja === 'mapa') {
-      const w = await odswiez($)
+      await odswiez($)
       const otwarte = await $.ui.open({ id: PANEL, title: TYTUL })
       if (otwarte.isPlaced) return { drop: 'Mapa projektu jest otwarta.' }
-      // Okno za wąskie albo brak panelu: ta sama mapa jako zwykły tekst.
-      return { drop: ['Mapa projektu', ...mapa(w.projekt).map(l => l.tekst)].join('\n') }
+      // Powód odrzucenia nie zachowuje nowych linii, więc mapę tekstem daje polecenie /mapa.
+      return { drop: 'Okno jest za wąskie na panel. Poszerz okno albo wpisz /mapa, żeby zobaczyć mapę tutaj.' }
     }
 
     if (slowo?.akcja === 'motyw') {
