@@ -32,8 +32,10 @@
 - 2026-12-02 · Mapa pokazuje etapy projektu ucznia, nie lekcje; nawyki pracy z AI są wplecione.
 - 2026-12-02 · Alfa: stronę robi koleżanka przy klawiaturze, szef obok; zakres strony wybiera ona w rozmowie z Trurlem; strona zostaje na komputerze, publikacja po alfie.
 - 2026-12-02 · Alfa musi mieć: rozmowę startową z planem, pracę nad zadaniami (dziś), wygląd Trurla i łatwą instalację (jutro).
+- 2026-12-02 · Etapy mapy projektu: Pomysł → Plan → Budowa → Sprawdzenie → Gotowe (proste nazwy, bez klimatu). Próba rdzenia na żywo dziś, gdy wyko skończy.
 
 ## Klapka
+- 2026-12-02 · Alfa jako plugin `plugin/` (skille `trurl`, `dalej`, `sprawdz`, hook SessionStart); pliki ucznia w `trurl/` (plan, zadania, decyzje, stan.json); rdzeń i wygląd robi ten sam wyko (kontynuacja wątku interfejs).
 <!-- RRRR-MM-DD · decyzja „jak” jednym zdaniem. Szef może poprosić o zmianę. -->
 - 2026-12-02 · Research robi jeden wyko (Sonnet) w tle, do jednego pliku `wiedza/research-droga.md`; Klapek z raportu robi stronę.
 - 2026-12-02 · Forma (na prośbę szefa): Trurl to „przebudowa terminala” w Claude Code: plugin z modem (panel z mapą drogi, pasek, motyw w lawendzie i kremie), styl odpowiedzi i polecenia. Własna aplikacja odpada na teraz, bo logowanie kontem claude.ai w cudzej aplikacji wymaga zgody Anthropic (`wiedza/interfejs.md`), a plugin działa na szkolnej subskrypcji i jest oficjalnie wspierany.
